@@ -114,5 +114,45 @@
       "ruben-gallego": "Ruben Gallego",
       "elissa-slotkin": "Elissa Slotkin"
     }
+  },
+  {
+    "date": "2026-11-30",
+    "headline": "Draft Groups Multiply Over Thanksgiving as Khanna Says There Is Room for Him Even if Ocasio-Cortez Runs",
+    "summary": [
+      "Thanksgiving week brought no declarations, but the outside organizing around the 2028 field kept growing. CNN counted nearly a dozen draft groups formed to recruit potential candidates, most of them aimed at Democrats. Ready for AOC reported more than 10,000 sign-ups on its first day, Run Kamala Run filed as a political action committee about two weeks after the midterms, and a Brooklyn tech worker's Draft Ossoff effort says 1,600 people have pledged to campaign for Jon Ossoff if he runs. A Harris spokesperson said she has not made any decisions and is not involved with these efforts, and Ossoff's office pointed back to his statements that he is not running.",
+      "Rep. Ro Khanna told NBC's Meet the Press on November 29 that there is a lane for him even if Alexandria Ocasio-Cortez enters, calling her a phenomenal talent and the race a marathon. Gov. Josh Shapiro filled in his foreign policy in interviews with the Wall Street Journal and the Atlantic Council, calling Israeli Prime Minister Benjamin Netanyahu a failed leader and saying neither President Trump nor President Biden used American leverage effectively during the Gaza war.",
+      "The RealClearPolling national average, built from four surveys taken October 31 to November 16, has Kamala Harris at 16.5 percent, Ossoff at 15, Ocasio-Cortez and Pete Buttigieg at 14 each and Gavin Newsom at 11.3. Prediction markets lean harder toward Ossoff, who was near 23 percent on Polymarket on November 23 despite saying he will not run. With no new polls and no change in anyone's stated plans, all odds hold this week, and the unlisted field stays at 15 percent. Senate Democrats choose their leader on December 1, with Chris Van Hollen challenging Chuck Schumer."
+    ],
+    "odds": {
+      "kamala-harris": 12,
+      "gavin-newsom": 11,
+      "alexandria-ocasio-cortez": 11,
+      "pete-buttigieg": 10,
+      "josh-shapiro": 9,
+      "jon-ossoff": 8,
+      "jb-pritzker": 6,
+      "andy-beshear": 5,
+      "mark-kelly": 4,
+      "ro-khanna": 3,
+      "cory-booker": 3,
+      "ruben-gallego": 2,
+      "elissa-slotkin": 1,
+      "_field": 15
+    },
+    "names": {
+      "kamala-harris": "Kamala Harris",
+      "gavin-newsom": "Gavin Newsom",
+      "alexandria-ocasio-cortez": "Alexandria Ocasio-Cortez",
+      "pete-buttigieg": "Pete Buttigieg",
+      "josh-shapiro": "Josh Shapiro",
+      "jon-ossoff": "Jon Ossoff",
+      "jb-pritzker": "JB Pritzker",
+      "andy-beshear": "Andy Beshear",
+      "mark-kelly": "Mark Kelly",
+      "ro-khanna": "Ro Khanna",
+      "cory-booker": "Cory Booker",
+      "ruben-gallego": "Ruben Gallego",
+      "elissa-slotkin": "Elissa Slotkin"
+    }
   }
 ]
