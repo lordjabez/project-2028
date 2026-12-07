@@ -154,5 +154,45 @@
       "ruben-gallego": "Ruben Gallego",
       "elissa-slotkin": "Elissa Slotkin"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "headline": "Schumer Says He Will Retire in 2028, Opening a Senate Path for Ocasio-Cortez, as Governors Push Back on the DNC's Money Pledge",
+    "summary": [
+      "Sen. Chuck Schumer announced on December 6 that he will not seek re-election in 2028, five days after Senate Democrats kept him as their leader over Chris Van Hollen by a reported 38-12 secret-ballot vote. The retirement removes the hardest part of a Senate run for Alexandria Ocasio-Cortez, who had said she would choose between a presidential bid and a challenge to Schumer. She praised him in a statement and did not say what she will do. With an open seat now available to her, we think a Senate run has become the likelier choice, and we lower her presidential odds from 11 to 9 percent even though prediction markets have not moved. Of the 2 points, 1 goes to Ro Khanna, who would gain the most in the progressive lane if she stays out, and 1 to the unlisted field, which rises to 16 percent.",
+      "At the Democratic Governors Association's winter meeting in Asheville, North Carolina, Andy Beshear handed the chair to Arizona Gov. Katie Hobbs and told Politico he is in active negotiations with DNC Chair Ken Martin over the party's debate pledge, arguing that its limits on super PAC money and joint fundraising favor members of Congress who can carry millions from federal accounts into a presidential race. A DNC official said the rules are final. New filings show Cory Booker with $23 million and Ocasio-Cortez and Khanna with more than $16 million each, while governors cannot move state campaign money into a federal race. The New York Times reported that Beshear and JB Pritzker also clashed at the meeting over how aggressively to confront President Trump.",
+      "A Harvard CAPS/Harris poll taken November 20 to 23 gives Kamala Harris 34 percent among Democrats, 14 points ahead of Gavin Newsom, with Ocasio-Cortez third at 11 percent. Newsom, who plans to announce his decision in early January, became the target of No to Newsom, a new super PAC advised by a former Trump political operative. Jon Ossoff still leads Polymarket, though his price has slipped from about 23 percent to about 18. Apart from the Ocasio-Cortez and Khanna moves, all odds hold this week."
+    ],
+    "odds": {
+      "kamala-harris": 12,
+      "gavin-newsom": 11,
+      "pete-buttigieg": 10,
+      "alexandria-ocasio-cortez": 9,
+      "josh-shapiro": 9,
+      "jon-ossoff": 8,
+      "jb-pritzker": 6,
+      "andy-beshear": 5,
+      "mark-kelly": 4,
+      "ro-khanna": 4,
+      "cory-booker": 3,
+      "ruben-gallego": 2,
+      "elissa-slotkin": 1,
+      "_field": 16
+    },
+    "names": {
+      "kamala-harris": "Kamala Harris",
+      "gavin-newsom": "Gavin Newsom",
+      "pete-buttigieg": "Pete Buttigieg",
+      "alexandria-ocasio-cortez": "Alexandria Ocasio-Cortez",
+      "josh-shapiro": "Josh Shapiro",
+      "jon-ossoff": "Jon Ossoff",
+      "jb-pritzker": "JB Pritzker",
+      "andy-beshear": "Andy Beshear",
+      "mark-kelly": "Mark Kelly",
+      "ro-khanna": "Ro Khanna",
+      "cory-booker": "Cory Booker",
+      "ruben-gallego": "Ruben Gallego",
+      "elissa-slotkin": "Elissa Slotkin"
+    }
   }
 ]
