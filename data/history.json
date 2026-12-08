@@ -194,5 +194,43 @@
       "ruben-gallego": "Ruben Gallego",
       "elissa-slotkin": "Elissa Slotkin"
     }
+  },
+  {
+    "date": "2026-12-08",
+    "headline": "Ocasio-Cortez Will Run for Schumer's Senate Seat Instead of President, Leaving the Progressive Lane Without a Leader",
+    "summary": [
+      "Alexandria Ocasio-Cortez announced on December 8 that she will run in 2028 for the Senate seat Chuck Schumer is giving up, forgoing a presidential campaign. In a video and an email to supporters two days after Schumer said he would retire, she said she would officially launch the campaign in the new year. She had been the best-known progressive weighing a White House bid, and her decision leaves the left flank of the Democratic field without an obvious leader roughly six months before the first DNC debate. Progressive Change Campaign Committee co-founder Adam Green urged her to reconsider, but we treat the announcement as firm and move her from the board to the list of those out.",
+      "We redistribute her 9 points. Ro Khanna, whom the Associated Press called the most likely beneficiary and who praised her decision, rises from 4 to 6 percent. Jon Ossoff, the favorite at last month's Crooked Con straw poll, rises from 8 to 9 even though he says he is not running; his Polymarket price is about 24 percent, up from about 18 at our previous edition. Gavin Newsom, who the AP noted has worked to win over progressives, rises from 11 to 12, and JB Pritzker, who has drawn some support on the left for his attacks on President Trump, rises from 6 to 7. The remaining 4 points go to the unlisted field, now 20 percent, because the progressive void may be filled by someone not on the board: Nina Turner, national co-chair of Bernie Sanders' last presidential campaign, told the AP she is seriously considering a run, Rep. Mark Pocan urged Chris Van Hollen, who has said he is not running, to consider a run, and some progressives are looking at Michigan Sen.-elect Abdul El-Sayed.",
+      "The rest of the board holds. Kamala Harris still leads the most recent national poll, Harvard CAPS/Harris's November survey, at 34 percent, and Newsom says he will decide in early January. Governors led by Andy Beshear are still pressing the DNC to loosen its debate pledge's limits on outside money, which the party says are final."
+    ],
+    "odds": {
+      "gavin-newsom": 12,
+      "kamala-harris": 12,
+      "pete-buttigieg": 10,
+      "josh-shapiro": 9,
+      "jon-ossoff": 9,
+      "jb-pritzker": 7,
+      "ro-khanna": 6,
+      "andy-beshear": 5,
+      "mark-kelly": 4,
+      "cory-booker": 3,
+      "ruben-gallego": 2,
+      "elissa-slotkin": 1,
+      "_field": 20
+    },
+    "names": {
+      "gavin-newsom": "Gavin Newsom",
+      "kamala-harris": "Kamala Harris",
+      "pete-buttigieg": "Pete Buttigieg",
+      "josh-shapiro": "Josh Shapiro",
+      "jon-ossoff": "Jon Ossoff",
+      "jb-pritzker": "JB Pritzker",
+      "ro-khanna": "Ro Khanna",
+      "andy-beshear": "Andy Beshear",
+      "mark-kelly": "Mark Kelly",
+      "cory-booker": "Cory Booker",
+      "ruben-gallego": "Ruben Gallego",
+      "elissa-slotkin": "Elissa Slotkin"
+    }
   }
 ]

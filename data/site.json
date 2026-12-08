@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-07",
-  "headline": "Schumer Says He Will Retire in 2028, Opening a Senate Path for Ocasio-Cortez, as Governors Push Back on the DNC's Money Pledge",
+  "updated": "2026-12-08",
+  "headline": "Ocasio-Cortez Will Run for Schumer's Senate Seat Instead of President, Leaving the Progressive Lane Without a Leader",
   "summary": [
-    "Sen. Chuck Schumer announced on December 6 that he will not seek re-election in 2028, five days after Senate Democrats kept him as their leader over Chris Van Hollen by a reported 38-12 secret-ballot vote. The retirement removes the hardest part of a Senate run for Alexandria Ocasio-Cortez, who had said she would choose between a presidential bid and a challenge to Schumer. She praised him in a statement and did not say what she will do. With an open seat now available to her, we think a Senate run has become the likelier choice, and we lower her presidential odds from 11 to 9 percent even though prediction markets have not moved. Of the 2 points, 1 goes to Ro Khanna, who would gain the most in the progressive lane if she stays out, and 1 to the unlisted field, which rises to 16 percent.",
-    "At the Democratic Governors Association's winter meeting in Asheville, North Carolina, Andy Beshear handed the chair to Arizona Gov. Katie Hobbs and told Politico he is in active negotiations with DNC Chair Ken Martin over the party's debate pledge, arguing that its limits on super PAC money and joint fundraising favor members of Congress who can carry millions from federal accounts into a presidential race. A DNC official said the rules are final. New filings show Cory Booker with $23 million and Ocasio-Cortez and Khanna with more than $16 million each, while governors cannot move state campaign money into a federal race. The New York Times reported that Beshear and JB Pritzker also clashed at the meeting over how aggressively to confront President Trump.",
-    "A Harvard CAPS/Harris poll taken November 20 to 23 gives Kamala Harris 34 percent among Democrats, 14 points ahead of Gavin Newsom, with Ocasio-Cortez third at 11 percent. Newsom, who plans to announce his decision in early January, became the target of No to Newsom, a new super PAC advised by a former Trump political operative. Jon Ossoff still leads Polymarket, though his price has slipped from about 23 percent to about 18. Apart from the Ocasio-Cortez and Khanna moves, all odds hold this week."
+    "Alexandria Ocasio-Cortez announced on December 8 that she will run in 2028 for the Senate seat Chuck Schumer is giving up, forgoing a presidential campaign. In a video and an email to supporters two days after Schumer said he would retire, she said she would officially launch the campaign in the new year. She had been the best-known progressive weighing a White House bid, and her decision leaves the left flank of the Democratic field without an obvious leader roughly six months before the first DNC debate. Progressive Change Campaign Committee co-founder Adam Green urged her to reconsider, but we treat the announcement as firm and move her from the board to the list of those out.",
+    "We redistribute her 9 points. Ro Khanna, whom the Associated Press called the most likely beneficiary and who praised her decision, rises from 4 to 6 percent. Jon Ossoff, the favorite at last month's Crooked Con straw poll, rises from 8 to 9 even though he says he is not running; his Polymarket price is about 24 percent, up from about 18 at our previous edition. Gavin Newsom, who the AP noted has worked to win over progressives, rises from 11 to 12, and JB Pritzker, who has drawn some support on the left for his attacks on President Trump, rises from 6 to 7. The remaining 4 points go to the unlisted field, now 20 percent, because the progressive void may be filled by someone not on the board: Nina Turner, national co-chair of Bernie Sanders' last presidential campaign, told the AP she is seriously considering a run, Rep. Mark Pocan urged Chris Van Hollen, who has said he is not running, to consider a run, and some progressives are looking at Michigan Sen.-elect Abdul El-Sayed.",
+    "The rest of the board holds. Kamala Harris still leads the most recent national poll, Harvard CAPS/Harris's November survey, at 34 percent, and Newsom says he will decide in early January. Governors led by Andy Beshear are still pressing the DNC to loosen its debate pledge's limits on outside money, which the party says are final."
   ],
   "candidates": [
     {
@@ -12,10 +12,16 @@
       "name": "Gavin Newsom",
       "title": "Governor of California (term ends January 2027)",
       "status": "undeclared",
-      "odds": 11,
+      "odds": 12,
       "bio": "Newsom was mayor of San Francisco and lieutenant governor before becoming governor in 2019. He is term-limited and leaves office in January 2027. He has built a national profile through confrontations with President Trump and a redistricting push in California.",
-      "outlook": "Newsom has a firm decision date, early January, and a clear public condition: he says he would not run against Harris. He is second in the latest Harvard CAPS/Harris poll at 20 percent and third in prediction markets, and Republicans are already organizing against him through a new super PAC. His odds hold until he decides.",
+      "outlook": "Newsom has a firm decision date, early January, and a clear public condition: he says he would not run against Harris. He is second in the latest Harvard CAPS/Harris poll at 20 percent and second in prediction markets, and Republicans are already organizing against him through a new super PAC. The Associated Press noted that he has worked to win over progressives, and with Ocasio-Cortez out his odds rise from 11 to 12 percent.",
       "headlines": [
+        {
+          "text": "With Ocasio-Cortez running for the Senate, the Associated Press noted that Newsom has worked to win over progressives and has perhaps the most progressive record among the 2028 prospects.",
+          "url": "https://www.news4jax.com/news/politics/2026/12/08/aoc-isnt-running-for-president-who-will-step-into-the-progressive-void-in-2028/",
+          "source": "Associated Press via News4JAX",
+          "date": "2026-12-08"
+        },
         {
           "text": "A super PAC called No to Newsom, advised by former Trump political operative Sean Dollman, launched with the stated goal of keeping Newsom out of the White House; a Newsom spokesperson said it shows whom Trump sees as his top threat.",
           "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4818586/no-to-newsom-super-pac-2028/",
@@ -27,12 +33,6 @@
           "url": "https://www.yahoo.com/news/politics/articles/potential-2028-presidential-front-runners-202920114.html",
           "source": "USA Today via Yahoo News",
           "date": "2026-12-02"
-        },
-        {
-          "text": "Newsom told Turkey's Anadolu news agency he will decide on a 2028 run in early January, after time with his family.",
-          "url": "https://www.yahoo.com/news/politics/articles/newsom-reveals-hell-decide-2028-070817546.html",
-          "source": "Fox News via Yahoo News",
-          "date": "2026-11-13"
         }
       ],
       "quotes": [
@@ -51,7 +51,7 @@
       "status": "undeclared",
       "odds": 12,
       "bio": "Harris was California attorney general, a U.S. senator, and vice president from 2021 to 2025. She was the Democratic nominee in 2024. She declined to run for governor of California in 2026 and campaigned for Democrats in the midterms.",
-      "outlook": "Harris leads the Harvard CAPS/Harris poll released December 2 with 34 percent among Democrats, 14 points ahead of Newsom, though her share in that pollster's series has drifted down from 38 percent in September. Prediction markets put her near 5 percent to win the nomination. She has not decided, and Newsom's pledge not to run against her means her choice shapes the whole field. Her odds hold.",
+      "outlook": "Harris leads the Harvard CAPS/Harris poll released December 2 with 34 percent among Democrats, 14 points ahead of Newsom, though her share in that pollster's series has drifted down from 38 percent in September. Prediction markets put her near 7 percent to win the nomination. She has not decided, and Newsom's pledge not to run against her means her choice shapes the whole field. Her odds hold.",
       "headlines": [
         {
           "text": "A Harvard CAPS/Harris poll taken November 20 to 23 found Harris leading Democrats with 34 percent, 14 points ahead of Newsom, with Ocasio-Cortez third at 11 percent.",
@@ -88,56 +88,13 @@
       ]
     },
     {
-      "slug": "alexandria-ocasio-cortez",
-      "name": "Alexandria Ocasio-Cortez",
-      "title": "U.S. Representative from New York",
-      "status": "undeclared",
-      "odds": 9,
-      "bio": "Ocasio-Cortez has represented parts of the Bronx and Queens since 2019. She toured the country with Sen. Bernie Sanders in 2025 and has become one of the best-known progressives in the party.",
-      "outlook": "Ocasio-Cortez has said she would choose between a presidential run and the Senate, and Schumer's December 6 announcement that he will retire means a Senate bid would no longer require challenging the party's leader for his seat. She praised Schumer without saying what she will do. We think an open seat in her home state makes the Senate the likelier choice and lower her odds from 11 to 9 percent, though prediction markets still price her second at about 16 percent and she is third in the latest Harvard CAPS/Harris poll at 11 percent. She has more than $16 million in her House campaign account, which could fund either race.",
-      "headlines": [
-        {
-          "text": "Schumer announced he will not seek re-election in 2028, opening the New York Senate seat; Ocasio-Cortez issued a statement praising him and did not say whether she will run for it.",
-          "url": "https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/",
-          "source": "CBS News",
-          "date": "2026-12-06"
-        },
-        {
-          "text": "New federal filings show Ocasio-Cortez with more than $16 million in her campaign account, money that governors weighing 2028 runs say gives members of Congress a head start.",
-          "url": "https://www.yahoo.com/news/politics/articles/beshear-calls-dnc-change-super-220910831.html",
-          "source": "Politico via Yahoo News",
-          "date": "2026-12-05"
-        },
-        {
-          "text": "A Ready for AOC draft group staffed by veterans of the Mamdani and Sanders campaigns reported more than 10,000 sign-ups on its first day and has begun rolling out endorsements from democratic socialist state legislators.",
-          "url": "https://www.cnn.com/2026/11/29/politics/2028-democrats-draft-presidential-campaign",
-          "source": "CNN",
-          "date": "2026-11-29"
-        }
-      ],
-      "quotes": [
-        {
-          "text": "I think, right now, this election just happened. We got to work on getting results for people.",
-          "url": "https://www.yahoo.com/news/politics/articles/aoc-leaves-door-open-2028-145229834.html",
-          "source": "Fox News via Yahoo News",
-          "date": "2026-11-19"
-        },
-        {
-          "text": "I haven't ruled out the possibility, and I'm very humbled [by] the tremendous amount of support out there.",
-          "url": "https://www.cnbc.com/2026/08/09/ocasio-cortez-hasnt-ruled-out-running-for-president-or-senate-in-2028.html",
-          "source": "CNBC",
-          "date": "2026-08-09"
-        }
-      ]
-    },
-    {
       "slug": "pete-buttigieg",
       "name": "Pete Buttigieg",
       "title": "Former U.S. Secretary of Transportation",
       "status": "undeclared",
       "odds": 10,
       "bio": "Buttigieg was mayor of South Bend, Indiana, and finished among the top candidates in the 2020 Democratic primary. He served as Transportation Secretary from 2021 to 2025.",
-      "outlook": "Buttigieg has said he leans toward running but will not announce anything soon, and his book Next comes out January 26. Former aides launched a draft PAC in November. Prediction markets price him near 6 percent, reflecting doubts about his support among Black voters ahead of a calendar that opens in South Carolina. His odds hold.",
+      "outlook": "Buttigieg has said he leans toward running but will not announce anything soon, and his book Next comes out January 26. Former aides launched a draft PAC in November. Prediction markets price him near 8 percent, reflecting doubts about his support among Black voters ahead of a calendar that opens in South Carolina. His odds hold.",
       "headlines": [
         {
           "text": "NBC News reported that Buttigieg's book is due out in January and that strategists expect potential candidates to use book tours as a springboard into campaigns.",
@@ -220,9 +177,9 @@
       "name": "JB Pritzker",
       "title": "Governor of Illinois",
       "status": "undeclared",
-      "odds": 6,
+      "odds": 7,
       "bio": "Pritzker, a billionaire and heir to the Hyatt hotel fortune, has been governor of Illinois since 2019. He has been a leading Democratic critic of President Trump and has funded abortion-rights and other Democratic causes.",
-      "outlook": "Pritzker won a third term on November 3 and has not ruled out a run. At the governors' meeting in Asheville he clashed with Beshear over how hard Democrats should fight Trump, according to the New York Times. Wealth gives him a financial advantage that the DNC's limits on outside money may sharpen, though his profile outside Illinois is thinner than that of the top contenders and markets price him under 2 percent. His odds hold.",
+      "outlook": "Pritzker won a third term on November 3 and has not ruled out a run. The Associated Press noted that his aggressive rhetoric against Trump has drawn some support from the left, which is now without Ocasio-Cortez, so his odds rise from 6 to 7 percent. He clashed with Beshear at the governors' meeting in Asheville over how hard to fight Trump, according to the New York Times, and his wealth is an advantage under the DNC's limits on outside money, but his profile outside Illinois is thinner than the top contenders' and markets price him under 3 percent.",
       "headlines": [
         {
           "text": "The New York Times reported that Pritzker and Beshear clashed at the Democratic governors' meeting in North Carolina over how aggressively to confront President Trump.",
@@ -343,10 +300,16 @@
       "name": "Ro Khanna",
       "title": "U.S. Representative from California",
       "status": "undeclared",
-      "odds": 4,
+      "odds": 6,
       "bio": "Khanna has represented a Silicon Valley district since 2017 and was a national co-chair of Bernie Sanders's 2020 campaign. He has built a profile on economic nationalism, Medicare for All and opposition to foreign wars.",
-      "outlook": "Khanna told Meet the Press on November 29 that there is a lane for him even if Ocasio-Cortez runs, and he has said he will decide with his family over the holidays. Schumer's retirement makes a Senate run by Ocasio-Cortez more likely, which would leave Khanna better placed in the progressive lane, so his odds rise from 3 to 4 percent. He has more than $16 million in his House account and says he intends to sign the DNC pledge if he runs, but progressives are not unified behind him and markets price him under 2 percent.",
+      "outlook": "Ocasio-Cortez's December 8 decision to run for the Senate instead of president leaves Khanna as the best-known progressive openly weighing a run, and the Associated Press called him the most likely beneficiary, so his odds rise from 4 to 6 percent. He has more than $16 million in his House account, a draft group led by Jamaal Bowman, and has said he will decide with his family over the holidays. Progressives are not unified behind him, others including Nina Turner are weighing runs for the same voters, and markets price him under 3 percent.",
       "headlines": [
+        {
+          "text": "After Ocasio-Cortez announced a Senate run, Khanna praised her decision in a statement, and the Associated Press reported he could be the most likely beneficiary in the progressive lane, though his rise is not assured.",
+          "url": "https://www.news4jax.com/news/politics/2026/12/08/aoc-isnt-running-for-president-who-will-step-into-the-progressive-void-in-2028/",
+          "source": "Associated Press via News4JAX",
+          "date": "2026-12-08"
+        },
         {
           "text": "Asked on Meet the Press whether he has a lane if Ocasio-Cortez runs, Khanna said he does and called for a robust primary and a new generation of leaders.",
           "url": "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-29-2026-rcna611775",
@@ -358,26 +321,20 @@
           "url": "https://www.yahoo.com/news/politics/articles/beshear-calls-dnc-change-super-220910831.html",
           "source": "Politico via Yahoo News",
           "date": "2026-12-05"
-        },
-        {
-          "text": "Allies of Khanna, including former Rep. Jamaal Bowman, launched a draft campaign two days after the midterms.",
-          "url": "https://www.nbcwashington.com/news/politics/ro-khanna-allies-launch-draft-campaign-2028-presidential-race/4178282/",
-          "source": "NBC News via NBC Washington",
-          "date": "2026-11-05"
         }
       ],
       "quotes": [
+        {
+          "text": "AOC is a generational talent and will impact this nation for decades to come. I am excited she will work to represent New York in the Senate.",
+          "url": "https://www.news4jax.com/news/politics/2026/12/08/aoc-isnt-running-for-president-who-will-step-into-the-progressive-void-in-2028/",
+          "source": "Associated Press via News4JAX",
+          "date": "2026-12-08"
+        },
         {
           "text": "She’s a phenomenal talent but of course there is. These things are marathons.",
           "url": "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-november-29-2026-rcna611775",
           "source": "NBC News",
           "date": "2026-11-29"
-        },
-        {
-          "text": "Whether I run or support someone else is something I will decide with my family after the holidays.",
-          "url": "https://www.nbcwashington.com/news/politics/ro-khanna-allies-launch-draft-campaign-2028-presidential-race/4178282/",
-          "source": "NBC News via NBC Washington",
-          "date": "2026-11-05"
         }
       ]
     },
@@ -423,10 +380,16 @@
       "name": "Jon Ossoff",
       "title": "U.S. Senator from Georgia",
       "status": "undeclared",
-      "odds": 8,
+      "odds": 9,
       "bio": "Jon Ossoff has represented Georgia in the U.S. Senate since 2021 and won a second term on November 3, 2026. A former investigative journalist, he is the youngest sitting Democratic senator.",
-      "outlook": "Ossoff topped Emerson's November poll and still leads Polymarket, though his price there has slipped from about 23 percent to about 18. He has said repeatedly that he is not running and pledged at an October debate to serve his full six-year term, and his office pointed back to those statements when asked about a Draft Ossoff group. We take the pledge seriously and hold him well below his polling and market price, but a swing-state winner this popular with the party stays on the board until the field is set.",
+      "outlook": "Ossoff topped Emerson's November poll and the Crooked Con straw poll, and his Polymarket price has risen to about 24 percent, the highest of anyone, with Ocasio-Cortez out of the presidential race. He has said repeatedly that he is not running and pledged at an October debate to serve his full six-year term, and we take that pledge seriously, holding him well below his polling and market price. We raise him from 8 to 9 percent because the Associated Press named him among those who could draw progressive support, though he has not backed Medicare for All.",
       "headlines": [
+        {
+          "text": "The Associated Press named Ossoff, the favorite at last month's Crooked Con, among the Democrats who could draw progressive support with Ocasio-Cortez out, while noting he has not signed on to priorities such as Medicare for All.",
+          "url": "https://www.news4jax.com/news/politics/2026/12/08/aoc-isnt-running-for-president-who-will-step-into-the-progressive-void-in-2028/",
+          "source": "Associated Press via News4JAX",
+          "date": "2026-12-08"
+        },
         {
           "text": "A Draft Ossoff group started by a Brooklyn tech worker says 1,600 people in all 50 states have pledged to campaign for Ossoff if he runs; his office referred questions to his past statements that he is not running.",
           "url": "https://www.cnn.com/2026/11/29/politics/2028-democrats-draft-presidential-campaign",
@@ -438,12 +401,6 @@
           "url": "https://emersoncollegepolling.com/national-poll-rubio-leads-2028-gop-nomination-contest-ossoff-rises-among-democrats/",
           "source": "Emerson College Polling",
           "date": "2026-11-19"
-        },
-        {
-          "text": "Asked at a Georgia Senate debate whether he would serve a full term, Ossoff said yes and repeated that he is not running for president.",
-          "url": "https://www.foxnews.com/politics/dem-senator-says-zero-interest-running-president-debate-gop-opponent",
-          "source": "Fox News",
-          "date": "2026-10-14"
         }
       ],
       "quotes": [
@@ -530,7 +487,7 @@
       ]
     }
   ],
-  "field_odds": 16,
+  "field_odds": 20,
   "results": [
     {
       "date": "2026-12-01",
@@ -625,6 +582,10 @@
     }
   ],
   "out": [
+    {
+      "name": "Alexandria Ocasio-Cortez",
+      "note": "announced on December 8, 2026, that she will run for the Senate seat Chuck Schumer is vacating instead of for president, with a formal launch planned for the new year"
+    },
     {
       "name": "Chris Van Hollen",
       "note": "said on November 13, 2026, that he is not running in 2028, as he challenges Chuck Schumer for Senate Democratic leader"
