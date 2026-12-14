@@ -232,5 +232,44 @@
       "ruben-gallego": "Ruben Gallego",
       "elissa-slotkin": "Elissa Slotkin"
     }
+  },
+  {
+    "date": "2026-12-14",
+    "headline": "Beshear Starts Hiring for an Expected Campaign as Whitmer Rules Out a Run and Democrats Pick Philadelphia for Their Convention",
+    "summary": [
+      "Andy Beshear took the clearest step yet toward a presidential campaign this week. Axios reported on December 13 that the Kentucky governor has hired Sam Newton of the Democratic Governors Association as his communications director, in what it called the clearest sign yet that Beshear will run. Beshear has not announced a campaign, but the hire moves him from talking about a run to staffing one, and his odds rise from 5 to 6 percent.",
+      "Two prominent Democrats ruled themselves out. Michigan Gov. Gretchen Whitmer, long mentioned as a contender, told the Associated Press in an interview published December 10 that she is not running for president in 2028, though she did not rule out serving as vice president. Michigan Sen.-elect Abdul El-Sayed, whom some progressives had looked to after Alexandria Ocasio-Cortez chose a Senate race, said he would serve his full six-year term. Neither was on our board, but with two names out of the unlisted field, its share falls from 20 to 19 percent, the point that goes to Beshear.",
+      "New polling shows how unsettled the race is. An NBC News survey taken November 16 to December 7 found Kamala Harris leading at 22 percent when Democrats were shown a list of names, followed by Jon Ossoff at 12 percent, but only 7 percent named her unprompted, and about half of Democrats named no recognizable candidate at all. A Manhattan Institute poll taken in late November had Harris at 8 percent, behind Ocasio-Cortez, Ossoff, Pete Buttigieg and El-Sayed. Ossoff, who has said he is not running, told a TMZ reporter on December 9 that he does not covet an office, an answer that did not repeat his earlier denials; we hold him at 9 percent pending anything firmer.",
+      "The Democratic National Committee chose Philadelphia on December 13 to host its August 2028 convention. Ro Khanna says he will decide over the Christmas holidays, Gavin Newsom in early January, and JB Pritzker made another trip to South Carolina, which votes first. A federal appeals court ruled on December 11 that the Pentagon cannot punish Mark Kelly over his video on unlawful orders; Kelly said he has no timeline for a decision. The rest of the board holds."
+    ],
+    "odds": {
+      "gavin-newsom": 12,
+      "kamala-harris": 12,
+      "pete-buttigieg": 10,
+      "josh-shapiro": 9,
+      "jon-ossoff": 9,
+      "jb-pritzker": 7,
+      "andy-beshear": 6,
+      "ro-khanna": 6,
+      "mark-kelly": 4,
+      "cory-booker": 3,
+      "ruben-gallego": 2,
+      "elissa-slotkin": 1,
+      "_field": 19
+    },
+    "names": {
+      "gavin-newsom": "Gavin Newsom",
+      "kamala-harris": "Kamala Harris",
+      "pete-buttigieg": "Pete Buttigieg",
+      "josh-shapiro": "Josh Shapiro",
+      "jon-ossoff": "Jon Ossoff",
+      "jb-pritzker": "JB Pritzker",
+      "andy-beshear": "Andy Beshear",
+      "ro-khanna": "Ro Khanna",
+      "mark-kelly": "Mark Kelly",
+      "cory-booker": "Cory Booker",
+      "ruben-gallego": "Ruben Gallego",
+      "elissa-slotkin": "Elissa Slotkin"
+    }
   }
 ]
