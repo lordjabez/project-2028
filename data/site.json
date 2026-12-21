@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-14",
-  "headline": "Beshear Starts Hiring for an Expected Campaign as Whitmer Rules Out a Run and Democrats Pick Philadelphia for Their Convention",
+  "updated": "2026-12-21",
+  "headline": "Khanna Lines Up Ron Klain and January Rallies, Beshear Picks a Louisville Headquarters, and Newsom Pushes Back His Decision",
   "summary": [
-    "Andy Beshear took the clearest step yet toward a presidential campaign this week. Axios reported on December 13 that the Kentucky governor has hired Sam Newton of the Democratic Governors Association as his communications director, in what it called the clearest sign yet that Beshear will run. Beshear has not announced a campaign, but the hire moves him from talking about a run to staffing one, and his odds rise from 5 to 6 percent.",
-    "Two prominent Democrats ruled themselves out. Michigan Gov. Gretchen Whitmer, long mentioned as a contender, told the Associated Press in an interview published December 10 that she is not running for president in 2028, though she did not rule out serving as vice president. Michigan Sen.-elect Abdul El-Sayed, whom some progressives had looked to after Alexandria Ocasio-Cortez chose a Senate race, said he would serve his full six-year term. Neither was on our board, but with two names out of the unlisted field, its share falls from 20 to 19 percent, the point that goes to Beshear.",
-    "New polling shows how unsettled the race is. An NBC News survey taken November 16 to December 7 found Kamala Harris leading at 22 percent when Democrats were shown a list of names, followed by Jon Ossoff at 12 percent, but only 7 percent named her unprompted, and about half of Democrats named no recognizable candidate at all. A Manhattan Institute poll taken in late November had Harris at 8 percent, behind Ocasio-Cortez, Ossoff, Pete Buttigieg and El-Sayed. Ossoff, who has said he is not running, told a TMZ reporter on December 9 that he does not covet an office, an answer that did not repeat his earlier denials; we hold him at 9 percent pending anything firmer.",
-    "The Democratic National Committee chose Philadelphia on December 13 to host its August 2028 convention. Ro Khanna says he will decide over the Christmas holidays, Gavin Newsom in early January, and JB Pritzker made another trip to South Carolina, which votes first. A federal appeals court ruled on December 11 that the Pentagon cannot punish Mark Kelly over his video on unlawful orders; Kelly said he has no timeline for a decision. The rest of the board holds."
+    "Two Democrats moved from weighing a campaign to building one this week. Ro Khanna's team has told Democrats that Ron Klain, President Biden's former White House chief of staff, will chair his likely campaign, Axios reported on December 15, and Khanna scheduled rallies for January 12 in Bucks County, Pennsylvania, and January 14 in the Bay Area after telling CBS he is leaning toward a run. Andy Beshear hosted more than 100 donors, elected officials and allies in Frankfort on December 13 and 14, according to The New York Times, and CNN reported on December 19 that he is setting up a campaign headquarters in Louisville and has asked staff to move there as soon as January. Khanna and Beshear each rise from 6 to 7 percent.",
+    "Gavin Newsom slowed down. He told Bloomberg News in an interview published December 18 that he will take a beat and decide over the next month or two, later than the early January timeline he gave in November, and he said Khanna had been running for five years without the responsibility of governing California. Khanna answered on X that he had been busy getting the Epstein files released. Newsom has also said he would not run against Kamala Harris, who said on December 16 that she is actively thinking about a run but has not decided. With his decision delayed and still tied to hers, Newsom slips from 12 to 11 percent.",
+    "Harris's position is mixed. She still leads most national polling averages, but a Washington Post-Ipsos poll taken December 4 to 8 found 54 percent of Democratic-leaning voters saying she should not run again and 24 percent saying she should, and a Yale Youth Poll taken in November had Pete Buttigieg narrowly ahead of her, 16 to 14 percent. Her odds hold at 12 percent. Puck reported that JB Pritzker is likely to launch a campaign in the new year, and Jon Ossoff, who has said he is not running, released a report on alleged abuses at Florida's former Alligator Alcatraz detention center and called Gov. Ron DeSantis a coward for not answering questions about it. Both hold.",
+    "No major Democrat has formally declared. The unlisted field falls from 19 to 18 percent to make room for the moves above, and the rest of the board holds."
   ],
   "candidates": [
     {
@@ -13,21 +13,21 @@
       "name": "Gavin Newsom",
       "title": "Governor of California (term ends January 2027)",
       "status": "undeclared",
-      "odds": 12,
+      "odds": 11,
       "bio": "Newsom was mayor of San Francisco and lieutenant governor before becoming governor in 2019. He is term-limited and leaves office in January 2027. He has built a national profile through confrontations with President Trump and a redistricting push in California.",
-      "outlook": "Newsom has a firm decision date, early January, and a clear public condition: he says he would not run against Harris. He is second to Ossoff in prediction markets at about 13 percent and polls between 6 and 20 percent depending on the survey and how the question is asked, and Republicans are already organizing against him through a new super PAC. His odds hold.",
+      "outlook": "Newsom told Bloomberg News this week that he will take a beat and decide over the next month or two, later than the early January timeline he set in November, and he still says he would not run against Harris, who is actively weighing a bid. He is second to Ossoff in prediction markets and fell to 8 percent in a Yale Youth Poll taken in November, though other surveys put him in the low to mid teens. With his decision delayed and still tied to Harris's, his odds slip from 12 to 11 percent.",
       "headlines": [
         {
-          "text": "With Ocasio-Cortez running for the Senate, the Associated Press noted that Newsom has worked to win over progressives and has perhaps the most progressive record among the 2028 prospects.",
-          "url": "https://www.news4jax.com/news/politics/2026/12/08/aoc-isnt-running-for-president-who-will-step-into-the-progressive-void-in-2028/",
-          "source": "Associated Press via News4JAX",
-          "date": "2026-12-08"
+          "text": "Newsom told Bloomberg News he will take a beat and decide on a run over the next month or two, and said Khanna has been running for five years without the responsibility of governing California.",
+          "url": "https://www.yahoo.com/news/politics/articles/gavin-newsom-officially-sets-deadline-204855747.html",
+          "source": "MassLive via Yahoo News",
+          "date": "2026-12-18"
         },
         {
-          "text": "A super PAC called No to Newsom, advised by former Trump political operative Sean Dollman, launched with the stated goal of keeping Newsom out of the White House; a Newsom spokesperson said it shows whom Trump sees as his top threat.",
-          "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4818586/no-to-newsom-super-pac-2028/",
-          "source": "Washington Examiner",
-          "date": "2026-12-01"
+          "text": "The Yale Youth Poll, taken November 10 to 24, found Newsom at 8 percent among Democrats, down from 19 percent in the spring.",
+          "url": "https://www.metroweekly.com/2026/12/ok-boomer-pete-buttigieg-2028-base-skews-older/",
+          "source": "Metro Weekly",
+          "date": "2026-12-15"
         },
         {
           "text": "An NBC News poll taken November 16 to December 7 found Newsom at 10 percent among Democrats when given a list of names and 6 percent when respondents had to name a candidate unprompted.",
@@ -38,10 +38,16 @@
       ],
       "quotes": [
         {
-          "text": "So we'll spend the next few weeks with the family and make a decision early January.",
-          "url": "https://www.yahoo.com/news/politics/articles/newsom-reveals-hell-decide-2028-070817546.html",
-          "source": "Fox News via Yahoo News",
-          "date": "2026-11-13"
+          "text": "I think you know that we already see guys like Ro are announcing",
+          "url": "https://www.yahoo.com/news/politics/articles/gavin-newsom-officially-sets-deadline-204855747.html",
+          "source": "Bloomberg News via MassLive",
+          "date": "2026-12-18"
+        },
+        {
+          "text": "Who cares about the donors, man. They're getting rid of all the super PACs anyway",
+          "url": "https://www.yahoo.com/news/politics/articles/gavin-newsom-officially-sets-deadline-204855747.html",
+          "source": "Bloomberg News via MassLive",
+          "date": "2026-12-18"
         }
       ]
     },
@@ -52,39 +58,39 @@
       "status": "undeclared",
       "odds": 12,
       "bio": "Harris was California attorney general, a U.S. senator, and vice president from 2021 to 2025. She was the Democratic nominee in 2024. She declined to run for governor of California in 2026 and campaigned for Democrats in the midterms.",
-      "outlook": "Harris leads the list-based polls, at 22 percent in NBC News's new survey and 34 percent in Harvard CAPS/Harris's November poll, but she drew 7 percent when NBC asked Democrats to name a candidate unprompted and 8 percent in a Manhattan Institute poll. Prediction markets put her near 6 percent to win the nomination. She has not decided, and Newsom's pledge not to run against her means her choice shapes the whole field. Her odds hold.",
+      "outlook": "Harris said on December 16 that she is actively thinking about a run but has not decided, and laid out positions to the left of her 2024 platform, including ending the filibuster and a $25 minimum wage. She leads most national polling averages, but 54 percent of Democratic-leaning voters told a Washington Post-Ipsos poll she should not run again, she trailed Buttigieg in a Yale Youth Poll, and prediction markets put her near 7 percent to win the nomination. Newsom's pledge not to run against her means her choice still shapes the field. Her odds hold.",
       "headlines": [
+        {
+          "text": "Harris told Aaron Parnas she is actively thinking about a 2028 run but has not decided, and backed ending the filibuster, a $25 minimum wage and universal Medicare.",
+          "url": "https://yahoo.com/news/politics/article/2028-election-whos-lining-up-to-run-for-president--and-how-do-they-rank-in-the-polls-182009878.html",
+          "source": "Yahoo News",
+          "date": "2026-12-17"
+        },
+        {
+          "text": "A Washington Post-Ipsos poll taken December 4 to 8 found 54 percent of Democratic-leaning voters saying Harris should not run for president again and 24 percent saying she should.",
+          "url": "https://blog.fiftyplusone.news/p/the-2028-democratic-primary-is-anyones",
+          "source": "FiftyPlusOne",
+          "date": "2026-12-18"
+        },
         {
           "text": "An NBC News poll found Harris leading Democrats at 22 percent when shown a list of names, nearly double Ossoff's 12 percent, but at 7 percent when respondents had to name a candidate unprompted.",
           "url": "https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282",
           "source": "NBC News",
           "date": "2026-12-13"
-        },
-        {
-          "text": "A Manhattan Institute poll taken November 19 to 23 put Harris fifth among Democrats at 8 percent and found she was the contender Democrats would least like to see nominated.",
-          "url": "https://www.yahoo.com/news/politics/articles/warning-sign-democrats-2-lawmakers-162252230.html",
-          "source": "The Hill via Yahoo News",
-          "date": "2026-12-10"
-        },
-        {
-          "text": "A Harvard CAPS/Harris poll taken November 20 to 23 found Harris leading Democrats with 34 percent, 14 points ahead of Newsom, with Ocasio-Cortez third at 11 percent.",
-          "url": "https://www.yahoo.com/news/politics/articles/potential-2028-presidential-front-runners-202920114.html",
-          "source": "USA Today via Yahoo News",
-          "date": "2026-12-02"
         }
       ],
       "quotes": [
+        {
+          "text": "I am actively thinking about it. But I have truthfully not made a decision",
+          "url": "https://www.foxnews.com/politics/kamala-harris-actively-mulling-2028-white-house-bid",
+          "source": "Fox News",
+          "date": "2026-12-17"
+        },
         {
           "text": "Whether I’m in office or not, that’s the role I feel compelled to play.",
           "url": "https://whyy.org/articles/election-2026-midterms-2028-presidential-contenders/",
           "source": "Associated Press via WHYY",
           "date": "2026-11-05"
-        },
-        {
-          "text": "I have not decided if I'm going to run again.",
-          "url": "https://www.foxnews.com/politics/harris-keeps-2028-door-open-hits-midterm-campaign-trail-warns-28-wont-matter-without-2026",
-          "source": "Fox News",
-          "date": "2026-09-22"
         }
       ]
     },
@@ -95,8 +101,14 @@
       "status": "undeclared",
       "odds": 10,
       "bio": "Buttigieg was mayor of South Bend, Indiana, and finished among the top candidates in the 2020 Democratic primary. He served as Transportation Secretary from 2021 to 2025.",
-      "outlook": "Buttigieg has said he leans toward running, and his 17-city book tour, which begins with the January 26 release of Next and quickly sold out most stops, includes Michigan, Virginia and New Mexico, all early states on the DNC calendar. He polls around 10 percent and prediction markets price him near 9 percent, with doubts about his support among Black voters ahead of a calendar that opens in South Carolina. His odds hold.",
+      "outlook": "Buttigieg has said he leans toward running, and his 17-city tour for his book Next, released January 26, includes Michigan, Virginia and New Mexico, all early states on the DNC calendar. He narrowly led the Yale Youth Poll taken in November at 16 percent, on the strength of older voters, polls around 10 percent in most averages, and prediction markets price him near 8 percent. Doubts about his support among Black voters remain ahead of a calendar that opens in South Carolina. His odds hold.",
       "headlines": [
+        {
+          "text": "Buttigieg narrowly led the Democratic field in the Yale Youth Poll at 16 percent to Harris's 14, with 25 percent among Democrats 65 and older.",
+          "url": "https://www.metroweekly.com/2026/12/ok-boomer-pete-buttigieg-2028-base-skews-older/",
+          "source": "Metro Weekly",
+          "date": "2026-12-15"
+        },
         {
           "text": "Buttigieg announced a 17-city tour for his book Next, released January 26, with stops including Michigan, Wisconsin, North Carolina, Virginia and New Mexico; 12 stops sold out within a day, according to the Washington Post.",
           "url": "https://yahoo.com/news/politics/articles/majority-pete-buttigieg-book-tour-234445338.html",
@@ -108,12 +120,6 @@
           "url": "https://www.nbcnews.com/politics/politics-news/democrats-are-gaming-timing-2028-bids-politics-desk-rcna611193",
           "source": "NBC News",
           "date": "2026-11-24"
-        },
-        {
-          "text": "Allies led by his former Transportation Department chief of staff, Mohsin Syed, and former DNC-chair campaign manager Jennifer Holdsworth launched Team Pete PAC to urge Buttigieg to run.",
-          "url": "https://thenationaldesk.com/news/nation-world/allies-of-pete-buttigieg-launch-movement-to-get-him-to-run-for-president-2028-gavin-newsom-kamala-harris-dnc-rrt",
-          "source": "The National News Desk",
-          "date": "2026-11-19"
         }
       ],
       "quotes": [
@@ -180,8 +186,14 @@
       "status": "undeclared",
       "odds": 7,
       "bio": "Pritzker, a billionaire and heir to the Hyatt hotel fortune, has been governor of Illinois since 2019. He has been a leading Democratic critic of President Trump and has funded abortion-rights and other Democratic causes.",
-      "outlook": "Pritzker won a third term on November 3 and has not ruled out a run. He returned to South Carolina this week for a local party event and has cast himself as part of what he calls Team Fight against Trump, a pitch that has drawn some support on the left now that Ocasio-Cortez is out. His wealth is an advantage under the DNC's limits on outside money, but his profile outside Illinois is thinner than the top contenders' and markets price him near 3 percent. His odds hold.",
+      "outlook": "Pritzker won a third term on November 3 and has not ruled out a run; Puck reported this week that he is likely to launch a campaign in the new year, which his office did not confirm. He has made repeated trips to South Carolina, which votes first, and casts himself as part of what he calls Team Fight against Trump, a pitch with some appeal on the left now that Ocasio-Cortez is out. His wealth is an advantage under the DNC's limits on outside money, but his profile outside Illinois is thinner than the top contenders' and markets price him near 3 percent. His odds hold until he moves.",
       "headlines": [
+        {
+          "text": "Puck reported that Pritzker is likely to launch a presidential campaign in the new year; his office did not respond to a request to confirm the report.",
+          "url": "https://www.yahoo.com/news/politics/articles/pritzker-likely-announce-presidential-bid-155419330.html",
+          "source": "State Journal-Register via Yahoo News",
+          "date": "2026-12-15"
+        },
         {
           "text": "Pritzker was scheduled to attend a Peninsula Democrats holiday party in Charleston on December 12, another trip to South Carolina, which holds the first contest on the 2028 calendar.",
           "url": "https://abcnews4.com/news/local/gov-jb-pritzker-to-attend-peninsula-democrats-holiday-party-saturday-in-charleston",
@@ -193,12 +205,6 @@
           "url": "https://politicalwire.com/2026/12/07/beshear-and-pritzker-ignite-a-feud/",
           "source": "Political Wire, citing the New York Times",
           "date": "2026-12-07"
-        },
-        {
-          "text": "Pritzker, who can fund his own campaigns, told reporters the DNC pledge's push for transparency on dark money is a good thing but said he had not considered whether it should be rewritten.",
-          "url": "https://www.yahoo.com/news/politics/articles/beshear-calls-dnc-change-super-220910831.html",
-          "source": "Politico via Yahoo News",
-          "date": "2026-12-05"
         }
       ],
       "quotes": [
@@ -221,41 +227,41 @@
       "name": "Andy Beshear",
       "title": "Governor of Kentucky",
       "status": "undeclared",
-      "odds": 6,
+      "odds": 7,
       "bio": "Beshear was Kentucky attorney general before winning the governorship in 2019 and was re-elected in 2023, both times in a state that voted heavily for Donald Trump. He chaired the Democratic Governors Association in 2026, and his second term ends in December 2027.",
-      "outlook": "Beshear has begun hiring for an expected campaign, bringing on Sam Newton from the Democratic Governors Association as communications director, according to Axios, so his odds rise from 5 to 6 percent. He is the leading critic of the DNC's debate pledge, which he says favors candidates with federal war chests, and has positioned himself against Pritzker's more combative approach to Trump. He polls in the low single digits nationally, and prediction markets price him around 4 percent.",
+      "outlook": "Beshear hosted more than 100 donors, elected officials and allies in Frankfort for strategy sessions on his image and the early states, and CNN reports he is setting up a campaign headquarters in Louisville, with the DGA's executive director expected to work for a super PAC supporting him. He says he has no news yet, but he is now building a campaign rather than weighing one, so his odds rise from 6 to 7 percent. He polls in the low single digits nationally and prediction markets price him around 4 percent.",
       "headlines": [
+        {
+          "text": "CNN reported that Beshear is setting up a campaign headquarters in Louisville and has asked staff to move there as soon as January, and that DGA executive director Meghan Meehan-Draper is expected to work for a super PAC supporting him.",
+          "url": "https://www.yahoo.com/news/politics/articles/beshear-set-presidential-campaign-hq-183916087.html",
+          "source": "Louisville Courier Journal via Yahoo News",
+          "date": "2026-12-20"
+        },
+        {
+          "text": "The New York Times reported that Beshear hosted more than 100 donors, elected officials and other supporters in Frankfort for a dinner and strategy sessions on his image, his record and the early states.",
+          "url": "https://www.wkyt.com/2026/12/16/beshear-hosts-strategy-session-with-more-than-100-potential-supporters-new-york-times-reports/",
+          "source": "WKYT",
+          "date": "2026-12-16"
+        },
         {
           "text": "Axios reported that Beshear has hired Sam Newton of the Democratic Governors Association as his communications director, which it called the clearest sign yet that he will run for president.",
           "url": "https://politicalwire.com/2026/12/13/andy-beshear-starts-hiring-for-expected-2028-campaign/",
           "source": "Political Wire, citing Axios",
           "date": "2026-12-13"
-        },
-        {
-          "text": "Beshear told Politico he is in active negotiations with DNC Chair Ken Martin over the debate pledge, proposing that candidates be allowed one joint fundraising agreement with a state party; a DNC official said the rules are final.",
-          "url": "https://www.yahoo.com/news/politics/articles/beshear-calls-dnc-change-super-220910831.html",
-          "source": "Politico via Yahoo News",
-          "date": "2026-12-05"
-        },
-        {
-          "text": "The New York Times reported that Beshear and Pritzker clashed at the Democratic governors' meeting in North Carolina over how aggressively to confront President Trump.",
-          "url": "https://politicalwire.com/2026/12/07/beshear-and-pritzker-ignite-a-feud/",
-          "source": "Political Wire, citing the New York Times",
-          "date": "2026-12-07"
         }
       ],
       "quotes": [
+        {
+          "text": "We will let you know if and when we do, but right now we are getting ready for a good family Christmas and wrapping up a really good year for the Commonwealth",
+          "url": "https://www.wkyt.com/2026/12/16/beshear-hosts-strategy-session-with-more-than-100-potential-supporters-new-york-times-reports/",
+          "source": "WKYT",
+          "date": "2026-12-16"
+        },
         {
           "text": "Sometimes we mistake bluster and yelling for fighting.",
           "url": "https://www.yahoo.com/news/politics/articles/beshear-pritzker-trade-barbs-2028-160954290.html",
           "source": "Newsmax via Yahoo News",
           "date": "2026-12-07"
-        },
-        {
-          "text": "In the very least, we need a change in this policy",
-          "url": "https://www.yahoo.com/news/politics/articles/beshear-calls-dnc-change-super-220910831.html",
-          "source": "Politico via Yahoo News",
-          "date": "2026-12-05"
         }
       ]
     },
@@ -301,41 +307,41 @@
       "name": "Ro Khanna",
       "title": "U.S. Representative from California",
       "status": "undeclared",
-      "odds": 6,
+      "odds": 7,
       "bio": "Khanna has represented a Silicon Valley district since 2017 and was a national co-chair of Bernie Sanders's 2020 campaign. He has built a profile on economic nationalism, Medicare for All and opposition to foreign wars.",
-      "outlook": "With Ocasio-Cortez running for the Senate, Khanna is the best-known progressive openly weighing a run, and the Associated Press called him the most likely beneficiary. He has more than $16 million in his House account and the backing of progressive groups urging him in, and he says he will decide over the Christmas holidays. Progressives are not unified behind him and markets price him near 2.5 percent. His odds hold.",
+      "outlook": "Khanna told CBS on December 9 that he is leaning toward a run and will announce a decision in January. His team has told Democrats that Ron Klain, Biden's former White House chief of staff, will chair the campaign, and he has scheduled rallies for January 12 and 14. Those steps move him from weighing a run to preparing one, so his odds rise from 6 to 7 percent. He has more than $16 million in his House account, but progressives are not unified behind him and markets price him in the low single digits.",
       "headlines": [
         {
-          "text": "Khanna said he will decide on a run by the end of the year, as Progressive Democrats of America and RootsAction publicly urged him to launch a campaign.",
-          "url": "https://www.commondreams.org/news/ro-khanna-2028",
-          "source": "Common Dreams",
-          "date": "2026-12-09"
+          "text": "Khanna scheduled two rallies under the theme America's Next New Deal, on January 12 in Bucks County, Pennsylvania, where he grew up, and January 14 in the Bay Area.",
+          "url": "https://indiawest.com/ro-khanna-announces-rallies-while-moving-closer-to-2028-presidential-run/",
+          "source": "India-West",
+          "date": "2026-12-17"
         },
         {
-          "text": "After Ocasio-Cortez announced a Senate run, Khanna praised her decision in a statement, and the Associated Press reported he could be the most likely beneficiary in the progressive lane, though his rise is not assured.",
-          "url": "https://www.news4jax.com/news/politics/2026/12/08/aoc-isnt-running-for-president-who-will-step-into-the-progressive-void-in-2028/",
-          "source": "Associated Press via News4JAX",
-          "date": "2026-12-08"
+          "text": "Axios reported that Khanna and his advisers are telling Democrats that Ron Klain, Biden's former White House chief of staff, will chair his likely campaign.",
+          "url": "https://politicalwire.com/2026/12/16/ro-khanna-team-privately-says-klain-will-chair-campaign/",
+          "source": "Political Wire, citing Axios",
+          "date": "2026-12-16"
         },
         {
-          "text": "Filings show Khanna with more than $16 million in his campaign account, and he has said he intends to sign the DNC's pledge to denounce super PAC spending if he runs.",
-          "url": "https://www.yahoo.com/news/politics/articles/beshear-calls-dnc-change-super-220910831.html",
-          "source": "Politico via Yahoo News",
-          "date": "2026-12-05"
+          "text": "After Newsom said Khanna had been running for five years, Khanna replied on X that he had been busy getting the Epstein files released.",
+          "url": "https://www.yahoo.com/news/politics/articles/gavin-newsom-officially-sets-deadline-204855747.html",
+          "source": "MassLive via Yahoo News",
+          "date": "2026-12-18"
         }
       ],
       "quotes": [
+        {
+          "text": "Gavin, sorry you do not think my job is as big as yours.",
+          "url": "https://www.yahoo.com/news/politics/articles/gavin-newsom-officially-sets-deadline-204855747.html",
+          "source": "MassLive via Yahoo News",
+          "date": "2026-12-18"
+        },
         {
           "text": "I'll be making a decision over the Christmas holidays.",
           "url": "https://www.commondreams.org/news/ro-khanna-2028",
           "source": "Common Dreams",
           "date": "2026-12-09"
-        },
-        {
-          "text": "AOC is a generational talent and will impact this nation for decades to come. I am excited she will work to represent New York in the Senate.",
-          "url": "https://www.news4jax.com/news/politics/2026/12/08/aoc-isnt-running-for-president-who-will-step-into-the-progressive-void-in-2028/",
-          "source": "Associated Press via News4JAX",
-          "date": "2026-12-08"
         }
       ]
     },
@@ -383,8 +389,14 @@
       "status": "undeclared",
       "odds": 9,
       "bio": "Jon Ossoff has represented Georgia in the U.S. Senate since 2021 and won a second term on November 3, 2026. A former investigative journalist, he is the youngest sitting Democratic senator.",
-      "outlook": "Ossoff is second in NBC News's new poll and leads prediction markets at about 23 percent. He said in October that he had zero interest in running and pledged to serve his full term, and we hold him well below his polling and market price for that reason. His answer to TMZ this week, that he does not covet an office, stopped short of repeating that denial, but it is not a change of position, so his odds hold.",
+      "outlook": "Ossoff leads prediction markets and polls in the low teens. He said in October that he had zero interest in running and pledged to serve his full term, and we hold him well below his polling and market price for that reason. This week his office released a report on alleged abuses at Florida's former Alligator Alcatraz detention center and he called Gov. Ron DeSantis a coward, a national fight with another possible 2028 candidate, but asked about a White House bid he said he had nothing to add, so his odds hold.",
       "headlines": [
+        {
+          "text": "Ossoff's office released a report alleging human rights abuses at Florida's former Alligator Alcatraz detention center, and he said Gov. Ron DeSantis could be asked to testify before Congress.",
+          "url": "https://www.nbcnews.com/politics/congress/sen-jon-ossoff-says-coward-ron-desantis-must-answer-human-rights-abuse-rcna614987",
+          "source": "NBC News",
+          "date": "2026-12-16"
+        },
         {
           "text": "Asked twice by a TMZ reporter whether he wants to be president, Ossoff said he wants to have the most positive impact he can and does not covet an office, without repeating his earlier statements that he is not running.",
           "url": "https://abcnews4.com/news/nation-world/jon-ossoff-dodges-tmz-question-about-wanting-to-be-president-one-day-gavin-newsom-alexandria-ocasio-cortez-kamala-harris-rrt",
@@ -396,20 +408,14 @@
           "url": "https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282",
           "source": "NBC News",
           "date": "2026-12-13"
-        },
-        {
-          "text": "The Associated Press named Ossoff, the favorite at last month's Crooked Con, among the Democrats who could draw progressive support with Ocasio-Cortez out, while noting he has not signed on to priorities such as Medicare for All.",
-          "url": "https://www.news4jax.com/news/politics/2026/12/08/aoc-isnt-running-for-president-who-will-step-into-the-progressive-void-in-2028/",
-          "source": "Associated Press via News4JAX",
-          "date": "2026-12-08"
         }
       ],
       "quotes": [
         {
-          "text": "I don’t covet an office",
-          "url": "https://abcnews4.com/news/nation-world/jon-ossoff-dodges-tmz-question-about-wanting-to-be-president-one-day-gavin-newsom-alexandria-ocasio-cortez-kamala-harris-rrt",
-          "source": "The National News Desk via ABC News 4",
-          "date": "2026-12-10"
+          "text": "I don’t have anything to add publicly on presidential politics, and this is not about presidential politics.",
+          "url": "https://www.nbcnews.com/politics/congress/sen-jon-ossoff-says-coward-ron-desantis-must-answer-human-rights-abuse-rcna614987",
+          "source": "NBC News",
+          "date": "2026-12-16"
         },
         {
           "text": "I have zero interest in running for president. I'm not running for president. I'm running for re-election to the Senate.",
@@ -494,7 +500,7 @@
       ]
     }
   ],
-  "field_odds": 19,
+  "field_odds": 18,
   "results": [
     {
       "date": "2026-12-13",
@@ -541,16 +547,15 @@
   ],
   "calendar": [
     {
-      "date": "2026-12-31",
-      "label": "Late Dec 2026",
+      "date": "2027-01-08",
+      "label": "Jan 2027",
       "event": "Khanna decision expected",
-      "note": "Ro Khanna says he will decide over the Christmas holidays."
+      "note": "Ro Khanna says he is leaning toward a run and will announce his decision in January."
     },
     {
-      "date": "2027-01-01",
-      "event": "Newsom decision expected",
-      "note": "Newsom says he will decide after spending the next few weeks with his family.",
-      "label": "Early Jan 2027"
+      "date": "2027-01-12",
+      "event": "Khanna rally in Bucks County, Pennsylvania",
+      "note": "The first of two America's Next New Deal rallies; the second is January 14 in the Bay Area."
     },
     {
       "date": "2027-01-15",
@@ -562,6 +567,12 @@
       "date": "2027-01-26",
       "event": "Buttigieg book published",
       "note": "Pete Buttigieg's book Next comes out, starting a 17-city book tour; NBC News reports strategists expect the first campaign launches in January and most of the field in place by the end of March."
+    },
+    {
+      "date": "2027-02-01",
+      "label": "Jan or Feb 2027",
+      "event": "Newsom decision expected",
+      "note": "Newsom says he will take a beat and decide over the next month or two."
     },
     {
       "date": "2027-06-15",

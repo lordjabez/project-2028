@@ -271,5 +271,44 @@
       "ruben-gallego": "Ruben Gallego",
       "elissa-slotkin": "Elissa Slotkin"
     }
+  },
+  {
+    "date": "2026-12-21",
+    "headline": "Khanna Lines Up Ron Klain and January Rallies, Beshear Picks a Louisville Headquarters, and Newsom Pushes Back His Decision",
+    "summary": [
+      "Two Democrats moved from weighing a campaign to building one this week. Ro Khanna's team has told Democrats that Ron Klain, President Biden's former White House chief of staff, will chair his likely campaign, Axios reported on December 15, and Khanna scheduled rallies for January 12 in Bucks County, Pennsylvania, and January 14 in the Bay Area after telling CBS he is leaning toward a run. Andy Beshear hosted more than 100 donors, elected officials and allies in Frankfort on December 13 and 14, according to The New York Times, and CNN reported on December 19 that he is setting up a campaign headquarters in Louisville and has asked staff to move there as soon as January. Khanna and Beshear each rise from 6 to 7 percent.",
+      "Gavin Newsom slowed down. He told Bloomberg News in an interview published December 18 that he will take a beat and decide over the next month or two, later than the early January timeline he gave in November, and he said Khanna had been running for five years without the responsibility of governing California. Khanna answered on X that he had been busy getting the Epstein files released. Newsom has also said he would not run against Kamala Harris, who said on December 16 that she is actively thinking about a run but has not decided. With his decision delayed and still tied to hers, Newsom slips from 12 to 11 percent.",
+      "Harris's position is mixed. She still leads most national polling averages, but a Washington Post-Ipsos poll taken December 4 to 8 found 54 percent of Democratic-leaning voters saying she should not run again and 24 percent saying she should, and a Yale Youth Poll taken in November had Pete Buttigieg narrowly ahead of her, 16 to 14 percent. Her odds hold at 12 percent. Puck reported that JB Pritzker is likely to launch a campaign in the new year, and Jon Ossoff, who has said he is not running, released a report on alleged abuses at Florida's former Alligator Alcatraz detention center and called Gov. Ron DeSantis a coward for not answering questions about it. Both hold.",
+      "No major Democrat has formally declared. The unlisted field falls from 19 to 18 percent to make room for the moves above, and the rest of the board holds."
+    ],
+    "odds": {
+      "kamala-harris": 12,
+      "gavin-newsom": 11,
+      "pete-buttigieg": 10,
+      "josh-shapiro": 9,
+      "jon-ossoff": 9,
+      "jb-pritzker": 7,
+      "andy-beshear": 7,
+      "ro-khanna": 7,
+      "mark-kelly": 4,
+      "cory-booker": 3,
+      "ruben-gallego": 2,
+      "elissa-slotkin": 1,
+      "_field": 18
+    },
+    "names": {
+      "kamala-harris": "Kamala Harris",
+      "gavin-newsom": "Gavin Newsom",
+      "pete-buttigieg": "Pete Buttigieg",
+      "josh-shapiro": "Josh Shapiro",
+      "jon-ossoff": "Jon Ossoff",
+      "jb-pritzker": "JB Pritzker",
+      "andy-beshear": "Andy Beshear",
+      "ro-khanna": "Ro Khanna",
+      "mark-kelly": "Mark Kelly",
+      "cory-booker": "Cory Booker",
+      "ruben-gallego": "Ruben Gallego",
+      "elissa-slotkin": "Elissa Slotkin"
+    }
   }
 ]
