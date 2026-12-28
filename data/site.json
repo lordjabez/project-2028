@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-21",
-  "headline": "Khanna Lines Up Ron Klain and January Rallies, Beshear Picks a Louisville Headquarters, and Newsom Pushes Back His Decision",
+  "updated": "2026-12-28",
+  "headline": "Ossoff Is Reported to Be Weighing a Run After Months of Denials, as Newsom Stretches His Decision Toward March and Wes Moore Joins the Board",
   "summary": [
-    "Two Democrats moved from weighing a campaign to building one this week. Ro Khanna's team has told Democrats that Ron Klain, President Biden's former White House chief of staff, will chair his likely campaign, Axios reported on December 15, and Khanna scheduled rallies for January 12 in Bucks County, Pennsylvania, and January 14 in the Bay Area after telling CBS he is leaning toward a run. Andy Beshear hosted more than 100 donors, elected officials and allies in Frankfort on December 13 and 14, according to The New York Times, and CNN reported on December 19 that he is setting up a campaign headquarters in Louisville and has asked staff to move there as soon as January. Khanna and Beshear each rise from 6 to 7 percent.",
-    "Gavin Newsom slowed down. He told Bloomberg News in an interview published December 18 that he will take a beat and decide over the next month or two, later than the early January timeline he gave in November, and he said Khanna had been running for five years without the responsibility of governing California. Khanna answered on X that he had been busy getting the Epstein files released. Newsom has also said he would not run against Kamala Harris, who said on December 16 that she is actively thinking about a run but has not decided. With his decision delayed and still tied to hers, Newsom slips from 12 to 11 percent.",
-    "Harris's position is mixed. She still leads most national polling averages, but a Washington Post-Ipsos poll taken December 4 to 8 found 54 percent of Democratic-leaning voters saying she should not run again and 24 percent saying she should, and a Yale Youth Poll taken in November had Pete Buttigieg narrowly ahead of her, 16 to 14 percent. Her odds hold at 12 percent. Puck reported that JB Pritzker is likely to launch a campaign in the new year, and Jon Ossoff, who has said he is not running, released a report on alleged abuses at Florida's former Alligator Alcatraz detention center and called Gov. Ron DeSantis a coward for not answering questions about it. Both hold.",
-    "No major Democrat has formally declared. The unlisted field falls from 19 to 18 percent to make room for the moves above, and the rest of the board holds."
+    "Jon Ossoff, who said in October that he had zero interest in running for president, is now privately weighing a 2028 campaign, according to CNN reporting carried by other outlets on December 25. He has told allies he will think about it over the holidays and feels no pressure to announce soon. Forbes reported on December 27 that he has become an early favorite of wealthy Democratic donors, and a December poll of likely Georgia voters had him leading Kamala Harris in the state's Democratic field, 24 to 12 percent. His denials were the main reason we held him well below his standing in polls and prediction markets, so he rises from 9 to 11 percent.",
+    "Gavin Newsom moved the other way. At a December 22 briefing he said his decision could come in January, February or maybe March, his second delay in a week, and in an exit interview with ABC7 he said he feels less pressure to run than he did a year and a half ago. He repeated that he will not run if Harris does and said his family has to agree. He leaves office on January 4. He slips from 11 to 10 percent. Harris, who said on December 16 that she is actively thinking about a run, holds at 12.",
+    "The competition for staff is in the open. Politico reported on December 21 that Mark Kelly and Cory Booker have hired veteran campaign managers for top roles, that Ro Khanna has senior advisers in place in South Carolina, Nevada and New Hampshire, and that Wes Moore's team is interviewing national political staff in case he runs. Moore, who was re-elected governor of Maryland in November and now says he does not know whether he will run, joins the board at 2 percent. Amy Klobuchar, Minnesota's governor-elect, ruled out a 2028 campaign on CNN on December 27. Her Senate colleague Raphael Warnock of Georgia, who has left the question open, told The Washington Post it is hard to imagine a Democratic ticket without a Southerner on it; he remains part of the unlisted field.",
+    "No major Democrat has formally declared, and the first announcements are expected in January. The unlisted field falls from 18 to 15 percent, reflecting Moore's addition and Ossoff's rise, and the rest of the board holds."
   ],
   "candidates": [
     {
@@ -13,41 +13,41 @@
       "name": "Gavin Newsom",
       "title": "Governor of California (term ends January 2027)",
       "status": "undeclared",
-      "odds": 11,
+      "odds": 10,
       "bio": "Newsom was mayor of San Francisco and lieutenant governor before becoming governor in 2019. He is term-limited and leaves office in January 2027. He has built a national profile through confrontations with President Trump and a redistricting push in California.",
-      "outlook": "Newsom told Bloomberg News this week that he will take a beat and decide over the next month or two, later than the early January timeline he set in November, and he still says he would not run against Harris, who is actively weighing a bid. He is second to Ossoff in prediction markets and fell to 8 percent in a Yale Youth Poll taken in November, though other surveys put him in the low to mid teens. With his decision delayed and still tied to Harris's, his odds slip from 12 to 11 percent.",
+      "outlook": "Newsom said on December 22 that his decision could come in January, February or maybe March, the second time in a week he has pushed back a timeline that began as early January. He told ABC7 he feels less pressure to run than he did a year and a half ago, that his wife and children have to agree, and that he meant his pledge not to run against Harris. He was second to Harris at 16 percent in a mid-December Echelon Insights poll and is second to Ossoff in prediction markets, but he loses the governor's platform on January 4 while others hire. His odds slip from 11 to 10 percent.",
       "headlines": [
+        {
+          "text": "At a December 22 briefing, Newsom said his decision could come in January, February or maybe March, later than the early January date he first gave.",
+          "url": "https://www.latintimes.com/gavin-newsom-2028-decision-family-kamala-harris-603513",
+          "source": "Latin Times",
+          "date": "2026-12-27"
+        },
+        {
+          "text": "In an exit interview, Newsom said his family and Harris's plans are the two things standing between him and a run, and that he and Harris have traded messages but not sat down to discuss it.",
+          "url": "https://abc7.com/story/gavin-newsom-says-family-kamala-harris-stand-between-2028-run-president/20191326/",
+          "source": "ABC7 Los Angeles",
+          "date": "2026-12-23"
+        },
         {
           "text": "Newsom told Bloomberg News he will take a beat and decide on a run over the next month or two, and said Khanna has been running for five years without the responsibility of governing California.",
           "url": "https://www.yahoo.com/news/politics/articles/gavin-newsom-officially-sets-deadline-204855747.html",
           "source": "MassLive via Yahoo News",
           "date": "2026-12-18"
-        },
-        {
-          "text": "The Yale Youth Poll, taken November 10 to 24, found Newsom at 8 percent among Democrats, down from 19 percent in the spring.",
-          "url": "https://www.metroweekly.com/2026/12/ok-boomer-pete-buttigieg-2028-base-skews-older/",
-          "source": "Metro Weekly",
-          "date": "2026-12-15"
-        },
-        {
-          "text": "An NBC News poll taken November 16 to December 7 found Newsom at 10 percent among Democrats when given a list of names and 6 percent when respondents had to name a candidate unprompted.",
-          "url": "https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282",
-          "source": "NBC News",
-          "date": "2026-12-13"
         }
       ],
       "quotes": [
         {
-          "text": "I think you know that we already see guys like Ro are announcing",
-          "url": "https://www.yahoo.com/news/politics/articles/gavin-newsom-officially-sets-deadline-204855747.html",
-          "source": "Bloomberg News via MassLive",
-          "date": "2026-12-18"
+          "text": "It was more chasing me a little bit, less so now",
+          "url": "https://abc7.com/story/gavin-newsom-says-family-kamala-harris-stand-between-2028-run-president/20191326/",
+          "source": "ABC7 Los Angeles",
+          "date": "2026-12-23"
         },
         {
-          "text": "Who cares about the donors, man. They're getting rid of all the super PACs anyway",
-          "url": "https://www.yahoo.com/news/politics/articles/gavin-newsom-officially-sets-deadline-204855747.html",
-          "source": "Bloomberg News via MassLive",
-          "date": "2026-12-18"
+          "text": "She was our nominee. She was the vice president of the United States. She's earned that right",
+          "url": "https://abc7.com/story/gavin-newsom-says-family-kamala-harris-stand-between-2028-run-president/20191326/",
+          "source": "ABC7 Los Angeles",
+          "date": "2026-12-23"
         }
       ]
     },
@@ -58,7 +58,7 @@
       "status": "undeclared",
       "odds": 12,
       "bio": "Harris was California attorney general, a U.S. senator, and vice president from 2021 to 2025. She was the Democratic nominee in 2024. She declined to run for governor of California in 2026 and campaigned for Democrats in the midterms.",
-      "outlook": "Harris said on December 16 that she is actively thinking about a run but has not decided, and laid out positions to the left of her 2024 platform, including ending the filibuster and a $25 minimum wage. She leads most national polling averages, but 54 percent of Democratic-leaning voters told a Washington Post-Ipsos poll she should not run again, she trailed Buttigieg in a Yale Youth Poll, and prediction markets put her near 7 percent to win the nomination. Newsom's pledge not to run against her means her choice still shapes the field. Her odds hold.",
+      "outlook": "Harris said on December 16 that she is actively thinking about a run but has not decided, and laid out positions to the left of her 2024 platform, including a $25 minimum wage. She leads most national polls, with 21 percent in a mid-December Echelon Insights survey, but 54 percent of Democratic-leaning voters told a Washington Post-Ipsos poll she should not run again, and prediction markets put her near 6 percent to win the nomination. Newsom repeated this week that he will not run if she does, so her choice still shapes the field. Her odds hold.",
       "headlines": [
         {
           "text": "Harris told Aaron Parnas she is actively thinking about a 2028 run but has not decided, and backed ending the filibuster, a $25 minimum wage and universal Medicare.",
@@ -73,10 +73,10 @@
           "date": "2026-12-18"
         },
         {
-          "text": "An NBC News poll found Harris leading Democrats at 22 percent when shown a list of names, nearly double Ossoff's 12 percent, but at 7 percent when respondents had to name a candidate unprompted.",
-          "url": "https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282",
-          "source": "NBC News",
-          "date": "2026-12-13"
+          "text": "An Echelon Insights poll taken December 10 to 14 had Harris leading the Democratic field at 21 percent, followed by Newsom at 16 and Buttigieg at 14.",
+          "url": "https://www.yahoo.com/news/politics/articles/kamala-harris-actively-thinking-2028-044658307.html",
+          "source": "Newsweek via Yahoo News",
+          "date": "2026-12-17"
         }
       ],
       "quotes": [
@@ -101,8 +101,14 @@
       "status": "undeclared",
       "odds": 10,
       "bio": "Buttigieg was mayor of South Bend, Indiana, and finished among the top candidates in the 2020 Democratic primary. He served as Transportation Secretary from 2021 to 2025.",
-      "outlook": "Buttigieg has said he leans toward running, and his 17-city tour for his book Next, released January 26, includes Michigan, Virginia and New Mexico, all early states on the DNC calendar. He narrowly led the Yale Youth Poll taken in November at 16 percent, on the strength of older voters, polls around 10 percent in most averages, and prediction markets price him near 8 percent. Doubts about his support among Black voters remain ahead of a calendar that opens in South Carolina. His odds hold.",
+      "outlook": "Buttigieg has said he leans toward running, and his 17-city tour for his book Next, released January 26, includes Michigan, Virginia and New Mexico, all early states on the DNC calendar. Politico reported this week that he made an unpublicized trip to South Carolina days after the midterms and met with Rep. Jim Clyburn, part of an effort to address doubts about his support among Black voters. He polls between 9 and 16 percent in recent national surveys, and prediction markets price him near 9 percent. His odds hold.",
       "headlines": [
+        {
+          "text": "Politico reported that Buttigieg traveled to Columbia, South Carolina, on November 6 without alerting the press, attending a ribbon-cutting and meeting privately with Rep. Jim Clyburn.",
+          "url": "https://www.thedailybeast.com/dem-star-pete-buttigieg-fuels-2028-buzz-with-secretive-south-carolina-trip",
+          "source": "The Daily Beast, citing Politico",
+          "date": "2026-12-22"
+        },
         {
           "text": "Buttigieg narrowly led the Democratic field in the Yale Youth Poll at 16 percent to Harris's 14, with 25 percent among Democrats 65 and older.",
           "url": "https://www.metroweekly.com/2026/12/ok-boomer-pete-buttigieg-2028-base-skews-older/",
@@ -114,15 +120,15 @@
           "url": "https://yahoo.com/news/politics/articles/majority-pete-buttigieg-book-tour-234445338.html",
           "source": "NewsNation via Yahoo News",
           "date": "2026-12-11"
-        },
-        {
-          "text": "NBC News reported that Buttigieg's book is due out in January and that strategists expect potential candidates to use book tours as a springboard into campaigns.",
-          "url": "https://www.nbcnews.com/politics/politics-news/democrats-are-gaming-timing-2028-bids-politics-desk-rcna611193",
-          "source": "NBC News",
-          "date": "2026-11-24"
         }
       ],
       "quotes": [
+        {
+          "text": "We took care never to insert ourselves somewhere that we weren’t being asked to come",
+          "url": "https://www.thedailybeast.com/dem-star-pete-buttigieg-fuels-2028-buzz-with-secretive-south-carolina-trip",
+          "source": "Politico via The Daily Beast",
+          "date": "2026-12-22"
+        },
         {
           "text": "I think I'm more inclined than not, but there's so much we don't know.",
           "url": "https://fox11online.com/news/nation-world/pete-buttigieg-is-leaning-towards-running-for-president-in-2028-gavin-newsom-kamala-harris-2020-california",
@@ -143,8 +149,14 @@
         "url": "https://commons.wikimedia.org/wiki/File:Josh_Shapiro_December_2025.jpg"
       },
       "bio": "Shapiro was Pennsylvania attorney general before winning the governorship in 2022. He was on Kamala Harris's vice presidential shortlist in 2024 and was re-elected on November 3, 2026.",
-      "outlook": "Shapiro followed his decisive re-election with a campaign-style speech in Denver and interviews staking out foreign policy positions, though he says the timing is a family decision and is not expected to move before his January inauguration. The DNC's choice of Philadelphia for its 2028 convention puts his home state at the center of the party's plans. National polls have him in the low single digits, 3 percent in NBC News's new survey, but his swing-state record makes him the strongest governor in the field on paper, and prediction markets price him near 5 percent. His odds hold.",
+      "outlook": "Shapiro is weighing a run and says the timing is a family decision. Jewish Insider reported this week that Pennsylvania's legislature, now fully under Democratic control, has scheduled about 14 session days for January and February, double the total of two years ago, which party insiders read as an effort to give him accomplishments to campaign on. National polls have him in the low to mid single digits, but his swing-state record makes him the strongest governor in the field on paper. His odds hold.",
       "headlines": [
+        {
+          "text": "Pennsylvania Democrats told Jewish Insider that an unusually early legislative calendar is meant to give Shapiro policy wins to present nationally; his team declined to comment.",
+          "url": "https://jewishinsider.com/2026/12/josh-shapiro-pennsylvania-democrats-2028-presidential-bid/",
+          "source": "Jewish Insider",
+          "date": "2026-12-24"
+        },
         {
           "text": "The DNC chose Philadelphia to host its 2028 convention; Shapiro, a possible candidate, said the choice shows the road to the White House runs through Pennsylvania.",
           "url": "https://krdo.com/politics/cnn-us-politics/2026/12/13/dnc-chooses-philadelphia-for-2028-convention/",
@@ -156,12 +168,6 @@
           "url": "https://www.ms.now/news/democratic-governors-get-their-swagger-back-at-north-carolina-conference",
           "source": "MS NOW",
           "date": "2026-12-07"
-        },
-        {
-          "text": "In interviews with the Wall Street Journal and the Atlantic Council, Shapiro called Netanyahu a failed leader, said neither Trump nor Biden used U.S. leverage well during the Gaza war, and called China perhaps America's greatest adversary.",
-          "url": "https://www.inquirer.com/politics/josh-shapiro-joe-biden-netanyahu-israel-20261128.html",
-          "source": "Philadelphia Inquirer",
-          "date": "2026-11-28"
         }
       ],
       "quotes": [
@@ -186,7 +192,7 @@
       "status": "undeclared",
       "odds": 7,
       "bio": "Pritzker, a billionaire and heir to the Hyatt hotel fortune, has been governor of Illinois since 2019. He has been a leading Democratic critic of President Trump and has funded abortion-rights and other Democratic causes.",
-      "outlook": "Pritzker won a third term on November 3 and has not ruled out a run; Puck reported this week that he is likely to launch a campaign in the new year, which his office did not confirm. He has made repeated trips to South Carolina, which votes first, and casts himself as part of what he calls Team Fight against Trump, a pitch with some appeal on the left now that Ocasio-Cortez is out. His wealth is an advantage under the DNC's limits on outside money, but his profile outside Illinois is thinner than the top contenders' and markets price him near 3 percent. His odds hold until he moves.",
+      "outlook": "Pritzker won a third term on November 3 and has not ruled out a run; Puck reported in mid-December that he is likely to launch a campaign in the new year, which his office did not confirm. He has made repeated trips to South Carolina, which votes first, and casts himself as part of what he calls Team Fight against Trump, a pitch with some appeal on the left now that Ocasio-Cortez is out. His wealth is an advantage under the DNC's limits on outside money, but his profile outside Illinois is thinner than the top contenders' and markets price him near 3 percent. His odds hold until he moves.",
       "headlines": [
         {
           "text": "Puck reported that Pritzker is likely to launch a presidential campaign in the new year; his office did not respond to a request to confirm the report.",
@@ -229,8 +235,14 @@
       "status": "undeclared",
       "odds": 7,
       "bio": "Beshear was Kentucky attorney general before winning the governorship in 2019 and was re-elected in 2023, both times in a state that voted heavily for Donald Trump. He chaired the Democratic Governors Association in 2026, and his second term ends in December 2027.",
-      "outlook": "Beshear hosted more than 100 donors, elected officials and allies in Frankfort for strategy sessions on his image and the early states, and CNN reports he is setting up a campaign headquarters in Louisville, with the DGA's executive director expected to work for a super PAC supporting him. He says he has no news yet, but he is now building a campaign rather than weighing one, so his odds rise from 6 to 7 percent. He polls in the low single digits nationally and prediction markets price him around 4 percent.",
+      "outlook": "Beshear is building a campaign without confirming one. CNN reported on December 19 that he is setting up a headquarters in Louisville and has asked staff to move there as soon as January, and Politico reported that he plans to bring over communications and fundraising staff from the Democratic Governors Association. In year-end interviews this week he pitched himself as a leader from outside both coasts and Washington who is not a Democratic version of Trump. He polls in the low single digits nationally. After last week's increase, his odds hold at 7 percent.",
       "headlines": [
+        {
+          "text": "In a year-end interview, Beshear said he had no news on a presidential run and described what voters may want as someone from where the South meets the Midwest who has never been part of the Washington elite.",
+          "url": "https://www.lex18.com/news/covering-kentucky/gov-andy-beshear-addresses-presidential-speculation-outlines-priorities-for-final-year-in-office",
+          "source": "LEX 18",
+          "date": "2026-12-22"
+        },
         {
           "text": "CNN reported that Beshear is setting up a campaign headquarters in Louisville and has asked staff to move there as soon as January, and that DGA executive director Meghan Meehan-Draper is expected to work for a super PAC supporting him.",
           "url": "https://www.yahoo.com/news/politics/articles/beshear-set-presidential-campaign-hq-183916087.html",
@@ -242,26 +254,20 @@
           "url": "https://www.wkyt.com/2026/12/16/beshear-hosts-strategy-session-with-more-than-100-potential-supporters-new-york-times-reports/",
           "source": "WKYT",
           "date": "2026-12-16"
-        },
-        {
-          "text": "Axios reported that Beshear has hired Sam Newton of the Democratic Governors Association as his communications director, which it called the clearest sign yet that he will run for president.",
-          "url": "https://politicalwire.com/2026/12/13/andy-beshear-starts-hiring-for-expected-2028-campaign/",
-          "source": "Political Wire, citing Axios",
-          "date": "2026-12-13"
         }
       ],
       "quotes": [
         {
-          "text": "We will let you know if and when we do, but right now we are getting ready for a good family Christmas and wrapping up a really good year for the Commonwealth",
-          "url": "https://www.wkyt.com/2026/12/16/beshear-hosts-strategy-session-with-more-than-100-potential-supporters-new-york-times-reports/",
-          "source": "WKYT",
-          "date": "2026-12-16"
+          "text": "I don't want to leave a broken country to my kids or anybody else's.",
+          "url": "https://www.lex18.com/news/covering-kentucky/gov-andy-beshear-addresses-presidential-speculation-outlines-priorities-for-final-year-in-office",
+          "source": "LEX 18",
+          "date": "2026-12-22"
         },
         {
-          "text": "Sometimes we mistake bluster and yelling for fighting.",
-          "url": "https://www.yahoo.com/news/politics/articles/beshear-pritzker-trade-barbs-2028-160954290.html",
-          "source": "Newsmax via Yahoo News",
-          "date": "2026-12-07"
+          "text": "If people want a Democratic version of Trump, I'm not their guy",
+          "url": "https://www.lex18.com/news/covering-kentucky/gov-andy-beshear-addresses-presidential-speculation-outlines-priorities-for-final-year-in-office",
+          "source": "LEX 18",
+          "date": "2026-12-22"
         }
       ]
     },
@@ -272,28 +278,34 @@
       "status": "undeclared",
       "odds": 4,
       "bio": "Kelly is a retired Navy captain and former astronaut who has represented Arizona in the Senate since 2020. He drew national attention after the Pentagon moved to demote him over a video urging service members to refuse illegal orders, and he sued Defense Secretary Pete Hegseth over it.",
-      "outlook": "Kelly told reporters on December 11 that he has no timeline for a decision, the same day an appeals court ruled the Pentagon cannot punish him over his video on unlawful orders. He polls in the mid to high single digits, 7 percent in NBC News's survey, and his $26 million federal account would let him move quickly under the DNC's limits on outside money. His military record and his clash with the administration are assets, but he lacks a large national base. His odds hold.",
+      "outlook": "Kelly has hired a veteran campaign manager for a top political role, built up his finance team and sought meetings with donors, Politico reported, but he says he is undecided. He polls in the mid to high single digits, and his $26 million federal account would let him move quickly under the DNC's limits on outside money. His military record and his clash with the administration are assets, but he lacks a large national base. The hiring keeps him among the likelier entrants without changing his standing, so his odds hold.",
       "headlines": [
+        {
+          "text": "Kelly's team confirmed that he has hired new political staff and said he is considering a run but has not made up his mind.",
+          "url": "https://www.azfamily.com/2026/12/22/mark-kelly-hires-political-staff-while-undecided-2028-run/",
+          "source": "AZFamily",
+          "date": "2026-12-22"
+        },
+        {
+          "text": "Politico reported that Kelly's operation has been asking donors for meetings in recent weeks and has built up its finance team over the past few months.",
+          "url": "https://www.yahoo.com/news/politics/articles/2028-talent-wars-underway-094500534.html",
+          "source": "Politico via Yahoo News",
+          "date": "2026-12-21"
+        },
         {
           "text": "A federal appeals court ruled 2-1 that Defense Secretary Pete Hegseth cannot punish Kelly over his video telling service members they can refuse unlawful orders, upholding a lower court's order.",
           "url": "https://abcnews.com/Politics/court-rules-hegseth-punish-sen-mark-kelly-video/story?id=138849147",
           "source": "ABC News",
           "date": "2026-12-11"
-        },
-        {
-          "text": "Kelly drew 7 percent among Democrats in an NBC News poll when given a list of names, sixth in the field.",
-          "url": "https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282",
-          "source": "NBC News",
-          "date": "2026-12-13"
-        },
-        {
-          "text": "Kelly had more than $26 million in his Senate campaign account at the end of September, among the largest war chests of any potential 2028 Democrat.",
-          "url": "https://www.yahoo.com/news/politics/articles/beshear-calls-dnc-change-super-220910831.html",
-          "source": "Politico via Yahoo News",
-          "date": "2026-12-05"
         }
       ],
       "quotes": [
+        {
+          "text": "We’ll make a decision about that. And so far, I’m undecided",
+          "url": "https://www.azfamily.com/2026/12/22/mark-kelly-hires-political-staff-while-undecided-2028-run/",
+          "source": "AZFamily",
+          "date": "2026-12-22"
+        },
         {
           "text": "I don't have a timeline. I'm discussing it, you know, with my wife, with my family. Gabby gets a say in this, you know.",
           "url": "https://townhall.com/news/frank-camp/2026/12/11/tick-tock-dem-senator-mark-kelly-asked-about-2028-presidential-run-n2687954",
@@ -309,8 +321,14 @@
       "status": "undeclared",
       "odds": 7,
       "bio": "Khanna has represented a Silicon Valley district since 2017 and was a national co-chair of Bernie Sanders's 2020 campaign. He has built a profile on economic nationalism, Medicare for All and opposition to foreign wars.",
-      "outlook": "Khanna told CBS on December 9 that he is leaning toward a run and will announce a decision in January. His team has told Democrats that Ron Klain, Biden's former White House chief of staff, will chair the campaign, and he has scheduled rallies for January 12 and 14. Those steps move him from weighing a run to preparing one, so his odds rise from 6 to 7 percent. He has more than $16 million in his House account, but progressives are not unified behind him and markets price him in the low single digits.",
+      "outlook": "Khanna has said he is leaning toward a run and will announce a decision in January, with rallies set for January 12 and 14. Ron Klain, Biden's former White House chief of staff, is expected to chair the campaign, and Politico reports he has former Sanders aide Jeff Weaver and senior advisers in South Carolina, Nevada and New Hampshire on board, though several people passed on policy and communications jobs. He has more than $16 million in his House account, but progressives are not unified behind him and he polls in the low single digits. After last week's increase, his odds hold at 7 percent.",
       "headlines": [
+        {
+          "text": "Politico reported that Khanna has lined up senior advisers in the first three nominating states but is still looking for a policy director after multiple people passed on senior roles.",
+          "url": "https://www.yahoo.com/news/politics/articles/2028-talent-wars-underway-094500534.html",
+          "source": "Politico via Yahoo News",
+          "date": "2026-12-21"
+        },
         {
           "text": "Khanna scheduled two rallies under the theme America's Next New Deal, on January 12 in Bucks County, Pennsylvania, where he grew up, and January 14 in the Bay Area.",
           "url": "https://indiawest.com/ro-khanna-announces-rallies-while-moving-closer-to-2028-presidential-run/",
@@ -322,12 +340,6 @@
           "url": "https://politicalwire.com/2026/12/16/ro-khanna-team-privately-says-klain-will-chair-campaign/",
           "source": "Political Wire, citing Axios",
           "date": "2026-12-16"
-        },
-        {
-          "text": "After Newsom said Khanna had been running for five years, Khanna replied on X that he had been busy getting the Epstein files released.",
-          "url": "https://www.yahoo.com/news/politics/articles/gavin-newsom-officially-sets-deadline-204855747.html",
-          "source": "MassLive via Yahoo News",
-          "date": "2026-12-18"
         }
       ],
       "quotes": [
@@ -352,33 +364,39 @@
       "status": "undeclared",
       "odds": 2,
       "bio": "Gallego is a Marine Corps veteran who served in the U.S. House from 2015 to 2025 and was elected to the Senate in 2024. He has emphasized working-class voters, including Latino men.",
-      "outlook": "Gallego said in Denver that his three young children will weigh heavily on his decision and that he would have to work out how to run without personal wealth. His October economic plan was read as groundwork for a campaign, but he starts from a low base nationally, under 1 percent in prediction markets, and shares a home state with Kelly.",
+      "outlook": "Gallego said this week that he sought Joe Biden's advice on running for president while raising young children and that it is part of his consideration, a sign he is still looking at a bid. He starts from a low base nationally, has about $2 million in his federal account and shares a home state with Kelly. CBS News reported in the summer that the Justice Department was investigating his use of campaign funds for family trips; he has denied wrongdoing and has not been charged, and his office called the inquiry politically motivated. His odds hold.",
       "headlines": [
+        {
+          "text": "Gallego said he asked former President Biden how to be a good father while running for office and while serving as president.",
+          "url": "https://www.aol.com/articles/ruben-gallego-enlists-biden-advice-184840000.html",
+          "source": "New York Post via AOL",
+          "date": "2026-12-25"
+        },
+        {
+          "text": "CBS News reported that the Justice Department was investigating Gallego's use of campaign funds for family trips; Gallego has denied wrongdoing and has not been charged.",
+          "url": "https://www.yahoo.com/news/politics/articles/doj-investigating-sen-ruben-gallegos-211901023.html",
+          "source": "CBS News via Yahoo News",
+          "date": "2026-07-01"
+        },
         {
           "text": "Gallego told reporters that raising three young children would be a major factor in whether he runs.",
           "url": "https://www.foxnews.com/politics/dems-descend-denver-size-2028-who-wants-race",
           "source": "Fox News",
           "date": "2026-11-14"
-        },
-        {
-          "text": "Gallego released an economic plan that includes a tax on data centers and a robot tax meant to protect workers from automation.",
-          "url": "https://www.kjzz.org/politics/2026-10-16/arizonas-sen-gallego-unveils-economic-plan-aimed-at-wage-stagnation-ai-job-loss",
-          "source": "KJZZ",
-          "date": "2026-10-16"
         }
       ],
       "quotes": [
+        {
+          "text": "gave me very good, frank advice, and I definitely have taken it to heart, and it’s part of my consideration.",
+          "url": "https://www.aol.com/articles/ruben-gallego-enlists-biden-advice-184840000.html",
+          "source": "Politico via New York Post and AOL",
+          "date": "2026-12-25"
+        },
         {
           "text": "I have three kids — 9, 3 and a 1-year-old. You know, it's hard to manage that schedule, and I have to figure out how to still be a good dad and run for office",
           "url": "https://www.foxnews.com/politics/dems-descend-denver-size-2028-who-wants-race",
           "source": "Fox News",
           "date": "2026-11-14"
-        },
-        {
-          "text": "So, we don't want to have a tax system that is designed to actually encourage automation.",
-          "url": "https://www.kjzz.org/politics/2026-10-16/arizonas-sen-gallego-unveils-economic-plan-aimed-at-wage-stagnation-ai-job-loss",
-          "source": "KJZZ",
-          "date": "2026-10-16"
         }
       ]
     },
@@ -387,27 +405,27 @@
       "name": "Jon Ossoff",
       "title": "U.S. Senator from Georgia",
       "status": "undeclared",
-      "odds": 9,
+      "odds": 11,
       "bio": "Jon Ossoff has represented Georgia in the U.S. Senate since 2021 and won a second term on November 3, 2026. A former investigative journalist, he is the youngest sitting Democratic senator.",
-      "outlook": "Ossoff leads prediction markets and polls in the low teens. He said in October that he had zero interest in running and pledged to serve his full term, and we hold him well below his polling and market price for that reason. This week his office released a report on alleged abuses at Florida's former Alligator Alcatraz detention center and he called Gov. Ron DeSantis a coward, a national fight with another possible 2028 candidate, but asked about a White House bid he said he had nothing to add, so his odds hold.",
+      "outlook": "CNN reported this week that Ossoff is privately weighing a campaign and has told allies he will think about it over the holidays, two months after he said he had zero interest and pledged to serve his full Senate term. He leads prediction markets at about 23 percent, polls around 11 percent nationally and is drawing interest from wealthy donors. We had discounted him because of his denials, and that discount shrinks now, so his odds rise from 9 to 11 percent. They stay below his market price because he has not said publicly that he is considering a run.",
       "headlines": [
         {
-          "text": "Ossoff's office released a report alleging human rights abuses at Florida's former Alligator Alcatraz detention center, and he said Gov. Ron DeSantis could be asked to testify before Congress.",
-          "url": "https://www.nbcnews.com/politics/congress/sen-jon-ossoff-says-coward-ron-desantis-must-answer-human-rights-abuse-rcna614987",
-          "source": "NBC News",
-          "date": "2026-12-16"
+          "text": "CNN reported that Ossoff is privately weighing a presidential run and has told allies he will consider it over the holidays without feeling pressure to announce soon.",
+          "url": "https://www.express-gazette.com/us-politics/sen-jon-ossoff-weighs-a-2028-white-house-run-weeks-after-saying-he-had-zero-interest-325728",
+          "source": "The Express Gazette, citing CNN",
+          "date": "2026-12-25"
         },
         {
-          "text": "Asked twice by a TMZ reporter whether he wants to be president, Ossoff said he wants to have the most positive impact he can and does not covet an office, without repeating his earlier statements that he is not running.",
-          "url": "https://abcnews4.com/news/nation-world/jon-ossoff-dodges-tmz-question-about-wanting-to-be-president-one-day-gavin-newsom-alexandria-ocasio-cortez-kamala-harris-rrt",
-          "source": "The National News Desk via ABC News 4",
-          "date": "2026-12-10"
+          "text": "Forbes reported that Ossoff has become an early favorite among wealthy Democratic donors, with backers including John Morgan, Reid Hoffman and Michael Novogratz.",
+          "url": "https://www.yahoo.com/news/politics/articles/jon-ossoff-no-longer-denying-130000965.html",
+          "source": "Forbes via Yahoo News",
+          "date": "2026-12-27"
         },
         {
-          "text": "Ossoff was second among Democrats at 12 percent in an NBC News poll when given a list of names, and tied for second at 6 percent when respondents had to name a candidate unprompted.",
-          "url": "https://www.nbcnews.com/politics/2028-election/poll-2028-democratic-republican-primary-leader-harris-vance-rubio-rcna613282",
-          "source": "NBC News",
-          "date": "2026-12-13"
+          "text": "A Rosetta Stone Communications poll of likely Georgia voters had Ossoff leading the state's 2028 Democratic field with 24.4 percent to Harris's 11.5; Georgia's other senator, Raphael Warnock, was seventh.",
+          "url": "https://www.wsbtv.com/news/local/ossoff-rubio-leading-presidential-polls-among-likely-georgia-voters/7EJ7JPSPHRDL5H3B64B3QJ5LQU/",
+          "source": "WSB-TV",
+          "date": "2026-12-17"
         }
       ],
       "quotes": [
@@ -432,25 +450,25 @@
       "status": "undeclared",
       "odds": 3,
       "bio": "Booker was mayor of Newark before winning a Senate seat in 2013, and he ran for the Democratic presidential nomination in 2020. He won re-election to a third full term on November 3, 2026.",
-      "outlook": "Booker made his fourth South Carolina trip of the year in November and has said he is giving a run a lot of thought. South Carolina votes first, and he reported $23 million in his federal account, an edge under the DNC's limits on outside money. His 2020 campaign ended before the first votes, and prediction markets give him under 1 percent. His odds hold.",
+      "outlook": "Booker has hired Preston Elliott, who managed re-election campaigns for Kathy Hochul and Gretchen Whitmer, as a senior political adviser, and Politico reports his team is talking to potential national and state staff. He has made repeated trips to South Carolina, which votes first, and reported $23 million in his federal account, an edge under the DNC's limits on outside money. His 2020 campaign ended before the first votes, and he remains in the low single digits in polls. His odds hold.",
       "headlines": [
+        {
+          "text": "Politico reported that Booker's team is talking to potential staff at the national and state levels, after he hired a veteran campaign manager for a top political role.",
+          "url": "https://www.yahoo.com/news/politics/articles/2028-talent-wars-underway-094500534.html",
+          "source": "Politico via Yahoo News",
+          "date": "2026-12-21"
+        },
+        {
+          "text": "Booker hired Preston Elliott as a senior political adviser; Elliott is expected to have a leadership role in a campaign if Booker runs.",
+          "url": "https://www.newsbreak.com/politico-560779/5055370406840-booker-taps-new-senior-political-aide-as-he-weighs-2028-white-house-run",
+          "source": "Politico via NewsBreak",
+          "date": "2026-12-08"
+        },
         {
           "text": "Booker's latest federal filing showed $23 million in his campaign account as of mid-November, the most of any potential 2028 Democrat in Congress.",
           "url": "https://www.yahoo.com/news/politics/articles/beshear-calls-dnc-change-super-220910831.html",
           "source": "Politico via Yahoo News",
           "date": "2026-12-05"
-        },
-        {
-          "text": "Booker told the Charleston NAACP's Freedom Fund Gala that a blue wave is not enough and called for an American change, on his fourth trip to South Carolina this year.",
-          "url": "https://www.yahoo.com/news/politics/articles/nj-us-sen-booker-urges-100000533.html",
-          "source": "Post and Courier via Yahoo News",
-          "date": "2026-11-21"
-        },
-        {
-          "text": "Booker said in Denver that he is giving a 2028 campaign serious thought while focusing on what he calls an American renewal.",
-          "url": "https://www.foxnews.com/politics/dems-descend-denver-size-2028-who-wants-race",
-          "source": "Fox News",
-          "date": "2026-11-14"
         }
       ],
       "quotes": [
@@ -498,9 +516,57 @@
           "date": "2026-11-14"
         }
       ]
+    },
+    {
+      "slug": "wes-moore",
+      "name": "Wes Moore",
+      "title": "Governor of Maryland",
+      "status": "undeclared",
+      "odds": 2,
+      "photo_credit": {
+        "author": "Maryland State Government",
+        "license": "CC BY-SA 4.0",
+        "url": "https://commons.wikimedia.org/wiki/File:Wes_Moore_Official_Governor_Portrait.jpg"
+      },
+      "bio": "Moore is an Army veteran and author who led the Robin Hood Foundation, a New York anti-poverty nonprofit, before winning the governorship in 2022. He is Maryland's first Black governor and was re-elected on November 3, 2026.",
+      "outlook": "Moore said twice in 2025 that he was not running, but since his re-election he has said he does not know and is still sorting it out. Politico reported on December 21 that his team is interviewing national political staff in case he runs, which is why he joins the board this week. He is little known nationally and polls in the low single digits, but a calendar that opens in South Carolina could give him an opening. He starts at 2 percent.",
+      "headlines": [
+        {
+          "text": "Politico reported that Moore's team is interviewing national political staff in case he decides to run for president.",
+          "url": "https://www.yahoo.com/news/politics/articles/2028-talent-wars-underway-094500534.html",
+          "source": "Politico via Yahoo News",
+          "date": "2026-12-21"
+        },
+        {
+          "text": "At a live Puck taping on December 17, Moore accused former Israeli Prime Minister Benjamin Netanyahu of war crimes and called for accountability for others involved in the war in Gaza.",
+          "url": "https://jewishinsider.com/2026/12/wes-moore-tough-tone-israel-teasing-presidential-ambitions/",
+          "source": "Jewish Insider",
+          "date": "2026-12-17"
+        },
+        {
+          "text": "Moore told Chuck Todd he was still deciding about 2028, less than two weeks after winning a second term.",
+          "url": "https://www.yahoo.com/news/politics/articles/moore-chances-2028-presidential-bid-011434684.html",
+          "source": "The Hill via Yahoo News",
+          "date": "2026-11-15"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "But the honest answer is, I don't know",
+          "url": "https://www.yahoo.com/news/politics/articles/moore-chances-2028-presidential-bid-011434684.html",
+          "source": "The Hill via Yahoo News",
+          "date": "2026-11-15"
+        },
+        {
+          "text": "This cannot just be about Bibi. It wasn’t just Bibi",
+          "url": "https://jewishinsider.com/2026/12/wes-moore-tough-tone-israel-teasing-presidential-ambitions/",
+          "source": "Jewish Insider",
+          "date": "2026-12-17"
+        }
+      ]
     }
   ],
-  "field_odds": 18,
+  "field_odds": 15,
   "results": [
     {
       "date": "2026-12-13",
@@ -547,6 +613,11 @@
   ],
   "calendar": [
     {
+      "date": "2027-01-04",
+      "event": "Newsom leaves office",
+      "note": "Xavier Becerra is inaugurated as governor of California, ending Gavin Newsom's eight years in the job."
+    },
+    {
       "date": "2027-01-08",
       "label": "Jan 2027",
       "event": "Khanna decision expected",
@@ -569,10 +640,10 @@
       "note": "Pete Buttigieg's book Next comes out, starting a 17-city book tour; NBC News reports strategists expect the first campaign launches in January and most of the field in place by the end of March."
     },
     {
-      "date": "2027-02-01",
-      "label": "Jan or Feb 2027",
+      "date": "2027-03-01",
+      "label": "Jan to Mar 2027",
       "event": "Newsom decision expected",
-      "note": "Newsom says he will take a beat and decide over the next month or two."
+      "note": "Newsom said on December 22 that his decision could come in January, February or maybe March."
     },
     {
       "date": "2027-06-15",
@@ -617,6 +688,10 @@
     }
   ],
   "out": [
+    {
+      "name": "Amy Klobuchar",
+      "note": "said on CNN on December 27, 2026, that she is not running for president in 2028, as she prepares to take office as governor of Minnesota"
+    },
     {
       "name": "Gretchen Whitmer",
       "note": "said in an Associated Press interview published December 10, 2026, that she is not running for president in 2028, while not ruling out serving as vice president"

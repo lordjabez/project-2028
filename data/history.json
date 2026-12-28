@@ -310,5 +310,46 @@
       "ruben-gallego": "Ruben Gallego",
       "elissa-slotkin": "Elissa Slotkin"
     }
+  },
+  {
+    "date": "2026-12-28",
+    "headline": "Ossoff Is Reported to Be Weighing a Run After Months of Denials, as Newsom Stretches His Decision Toward March and Wes Moore Joins the Board",
+    "summary": [
+      "Jon Ossoff, who said in October that he had zero interest in running for president, is now privately weighing a 2028 campaign, according to CNN reporting carried by other outlets on December 25. He has told allies he will think about it over the holidays and feels no pressure to announce soon. Forbes reported on December 27 that he has become an early favorite of wealthy Democratic donors, and a December poll of likely Georgia voters had him leading Kamala Harris in the state's Democratic field, 24 to 12 percent. His denials were the main reason we held him well below his standing in polls and prediction markets, so he rises from 9 to 11 percent.",
+      "Gavin Newsom moved the other way. At a December 22 briefing he said his decision could come in January, February or maybe March, his second delay in a week, and in an exit interview with ABC7 he said he feels less pressure to run than he did a year and a half ago. He repeated that he will not run if Harris does and said his family has to agree. He leaves office on January 4. He slips from 11 to 10 percent. Harris, who said on December 16 that she is actively thinking about a run, holds at 12.",
+      "The competition for staff is in the open. Politico reported on December 21 that Mark Kelly and Cory Booker have hired veteran campaign managers for top roles, that Ro Khanna has senior advisers in place in South Carolina, Nevada and New Hampshire, and that Wes Moore's team is interviewing national political staff in case he runs. Moore, who was re-elected governor of Maryland in November and now says he does not know whether he will run, joins the board at 2 percent. Amy Klobuchar, Minnesota's governor-elect, ruled out a 2028 campaign on CNN on December 27. Her Senate colleague Raphael Warnock of Georgia, who has left the question open, told The Washington Post it is hard to imagine a Democratic ticket without a Southerner on it; he remains part of the unlisted field.",
+      "No major Democrat has formally declared, and the first announcements are expected in January. The unlisted field falls from 18 to 15 percent, reflecting Moore's addition and Ossoff's rise, and the rest of the board holds."
+    ],
+    "odds": {
+      "kamala-harris": 12,
+      "jon-ossoff": 11,
+      "gavin-newsom": 10,
+      "pete-buttigieg": 10,
+      "josh-shapiro": 9,
+      "jb-pritzker": 7,
+      "andy-beshear": 7,
+      "ro-khanna": 7,
+      "mark-kelly": 4,
+      "cory-booker": 3,
+      "ruben-gallego": 2,
+      "wes-moore": 2,
+      "elissa-slotkin": 1,
+      "_field": 15
+    },
+    "names": {
+      "kamala-harris": "Kamala Harris",
+      "jon-ossoff": "Jon Ossoff",
+      "gavin-newsom": "Gavin Newsom",
+      "pete-buttigieg": "Pete Buttigieg",
+      "josh-shapiro": "Josh Shapiro",
+      "jb-pritzker": "JB Pritzker",
+      "andy-beshear": "Andy Beshear",
+      "ro-khanna": "Ro Khanna",
+      "mark-kelly": "Mark Kelly",
+      "cory-booker": "Cory Booker",
+      "ruben-gallego": "Ruben Gallego",
+      "wes-moore": "Wes Moore",
+      "elissa-slotkin": "Elissa Slotkin"
+    }
   }
 ]
